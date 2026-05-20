@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCIT Admin Panel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <!-- LOGIN SCREEN -->
+    <div id="loginScreen" class="login-screen">
+        <div class="login-box">
+            <div class="login-logo">
+                <img src="logoscit.png" alt="SCIT Logo" width="90" height="90" style="object-fit:contain;">
+                <h3>SCIT Admin</h3>
+                <p>Student Council of Information Technology</p>
+            </div>
+            <form id="loginForm" class="login-form">
+                <div class="mb-3">
+                    <label class="form-label">Username</label>
+                    <input type="text" class="form-control" id="adminUser" placeholder="admin" value="admin" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Password</label>
+                    <input type="password" class="form-control" id="adminPass" placeholder="Enter password" required>
+                </div>
+                <button type="submit" class="btn btn-login w-100">
+                    <i class="bi bi-box-arrow-in-right me-2"></i>Sign In
+                </button>
+                <div id="loginError" class="login-error mt-3" style="display:none;">
+                    <i class="bi bi-exclamation-triangle-fill me-1"></i> Invalid credentials
+                </div>
+            </form>
+            <div class="login-hint mt-3">
+                <small class="text-muted">Default: admin / scit2025</small>
+            </div>
+        </div>
+    </div>
+
+    <!-- ADMIN DASHBOARD -->
+    <div id="adminDashboard" class="admin-dashboard" style="display:none;">
+
+        <!-- Sidebar -->
+        <aside class="admin-sidebar">
+            <div class="sidebar-brand">
+                <i class="bi bi-shield-lock-fill"></i>
+                <span>SCIT Admin</span>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active" data-section="dashboard">
+                    <i class="bi bi-speedometer2"></i><span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-item" data-section="news">
+                    <i class="bi bi-newspaper"></i><span>News</span>
+                </a>
+                <a href="#" class="nav-item" data-section="officers">
+                    <i class="bi bi-people-fill"></i><span>Officers</span>
+                </a>
+                <a href="#" class="nav-item" data-section="publications">
+                    <i class="bi bi-journal-richtext"></i><span>Publications</span>
+                </a>
+                <a href="#" class="nav-item" data-section="homepage">
+                    <i class="bi bi-house-door-fill"></i><span>Home Page</span>
+                </a>
+                <a href="#" class="nav-item" data-section="aboutpage">
+                    <i class="bi bi-info-circle-fill"></i><span>About Page</span>
+                </a>
+                <a href="#" class="nav-item" data-section="messages">
+                    <i class="bi bi-envelope-fill"></i><span>Messages</span>
+                </a>
+                <a href="#" class="nav-item" data-section="settings">
+                    <i class="bi bi-gear-fill"></i><span>Settings</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <button class="btn btn-logout" onclick="adminLogout()">
+                    <i class="bi bi-box-arrow-left"></i><span>Logout</span>
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="admin-main">
+
+            <header class="admin-header">
+                <button class="btn btn-toggle" id="sidebarToggle"><i class="bi bi-list"></i></button>
+                <div class="header-right">
+                    <span class="admin-badge"><i class="bi bi-person-circle me-1"></i> Administrator</span>
+                    <a href="home.html" target="_blank" class="btn btn-view"><i class="bi bi-eye me-1"></i> View Site</a>
+                </div>
+            </header>
+
+            <!-- SECTION 1: DASHBOARD -->
+            <section class="content-section active" id="section-dashboard">
+                <h2 class="page-title">Dashboard</h2>
+                <div class="row g-4 mb-4">
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <div class="stat-card">
+                            <div class="stat-icon bg-blue"><i class="bi bi-newspaper"></i></div>
+                            <div class="stat-info"><h4 id="statNewsCount">0</h4><span>News</span></div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <div class="stat-card">
+                            <div class="stat-icon bg-green"><i class="bi bi-people-fill"></i></div>
+                            <div class="stat-info"><h4 id="statOfficersCount">0</h4><span>Officers</span></div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <div class="stat-card">
+                            <div class="stat-icon bg-orange"><i class="bi bi-journal-richtext"></i></div>
+                            <div class="stat-info"><h4 id="statPublicationsCount">0</h4><span>Publications</span></div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <div class="stat-card">
+                            <div class="stat-icon bg-red"><i class="bi bi-envelope-fill"></i></div>
+                            <div class="stat-info"><h4 id="statMessagesCount">0</h4><span>Messages</span></div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <div class="stat-card">
+                            <div class="stat-icon bg-purple"><i class="bi bi-eye-fill"></i></div>
+                            <div class="stat-info"><h4 id="statPageViews">0</h4><span>Page Views</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-lg-8">
+                        <div class="panel-card">
+                            <div class="panel-header"><h5><i class="bi bi-clock-history me-2"></i>Recent Activity</h5></div>
+                            <div class="panel-body"><ul class="activity-list" id="activityList"></ul></div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="panel-card">
+                            <div class="panel-header"><h5><i class="bi bi-lightning-charge-fill me-2"></i>Quick Actions</h5></div>
+                            <div class="panel-body">
+                                <div class="quick-actions">
+                                    <button class="btn btn-quick" onclick="showSection('news')"><i class="bi bi-plus-lg"></i>Add News</button>
+                                    <button class="btn btn-quick" onclick="showSection('officers')"><i class="bi bi-pencil-square"></i>Edit Officers</button>
+                                    <button class="btn btn-quick" onclick="showSection('publications')"><i class="bi bi-journal-plus"></i>Add Publication</button>
+                                    <button class="btn btn-quick" onclick="exportData()"><i class="bi bi-download"></i>Export Data</button>
+                                    <button class="btn btn-quick" onclick="resetData()"><i class="bi bi-arrow-counterclockwise"></i>Reset to Default</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 2: NEWS -->
+            <section class="content-section" id="section-news">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <h2 class="page-title">Manage News</h2>
+                    <button class="btn btn-primary" onclick="openNewsModal()"><i class="bi bi-plus-lg me-2"></i>Add News Article</button>
+                </div>
+                <div class="panel-card">
+                    <div class="table-responsive">
+                        <table class="table admin-table">
+                            <thead>
+                                <tr><th>Image</th><th>Title</th><th>Category</th><th>Date</th><th>Summary</th><th>Actions</th></tr>
+                            </thead>
+                            <tbody id="newsTableBody"><tr><td colspan="6" class="text-center py-4 text-muted">Loading...</td></tr></tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 3: OFFICERS -->
+            <section class="content-section" id="section-officers">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <h2 class="page-title">Manage Officers</h2>
+                    <button class="btn btn-primary" onclick="openOfficerModal()"><i class="bi bi-plus-lg me-2"></i>Add Officer</button>
+                </div>
+                <div class="row g-4" id="officersGrid"><div class="col-12 text-center py-4 text-muted">Loading...</div></div>
+            </section>
+
+            <!-- SECTION 4: PUBLICATIONS -->
+            <section class="content-section" id="section-publications">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <h2 class="page-title">Manage Publications</h2>
+                    <button class="btn btn-primary" onclick="openPublicationModal()"><i class="bi bi-plus-lg me-2"></i>Add Publication</button>
+                </div>
+                <div class="panel-card">
+                    <div class="table-responsive">
+                        <table class="table admin-table">
+                            <thead><tr><th>Image</th><th>Title / Category</th><th>Author</th><th>Date</th><th>Actions</th></tr></thead>
+                            <tbody id="publicationsTableBody"><tr><td colspan="5" class="text-center py-4 text-muted">Loading...</td></tr></tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 5: HOME PAGE CONTENT -->
+            <section class="content-section" id="section-homepage">
+                <h2 class="page-title mb-4">Home Page Content</h2>
+                <div class="panel-card">
+                    <div class="panel-header"><h5><i class="bi bi-house-door-fill me-2"></i>Hero Section</h5></div>
+                    <div class="panel-body">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label">Hero Title</label>
+                                <input type="text" class="form-control" id="homeHeroTitle">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Hero Subtitle</label>
+                                <input type="text" class="form-control" id="homeHeroSubtitle">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label">About Preview Text</label>
+                                <textarea class="form-control" rows="3" id="homeAboutText"></textarea>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel-card mt-4">
+                    <div class="panel-header"><h5><i class="bi bi-info-circle-fill me-2"></i>Accordion Sections</h5></div>
+                    <div class="panel-body">
+                        <div class="row g-3">
+                            <div class="col-md-4"><label class="form-label">Accordion 1 Title</label><input type="text" class="form-control" id="homeAccordion1Title"></div>
+                            <div class="col-md-8"><label class="form-label">Accordion 1 Body</label><textarea class="form-control" rows="3" id="homeAccordion1Body"></textarea></div>
+                            <div class="col-12"><label class="form-label">Accordion 1 Tags (comma-separated)</label><input type="text" class="form-control" id="homeAccordion1Tags"></div>
+                            
+                            <div class="col-md-4"><label class="form-label">Accordion 2 Title</label><input type="text" class="form-control" id="homeAccordion2Title"></div>
+                            <div class="col-md-8"><label class="form-label">Accordion 2 Body</label><textarea class="form-control" rows="3" id="homeAccordion2Body"></textarea></div>
+                            <div class="col-12"><label class="form-label">Accordion 2 Tags</label><input type="text" class="form-control" id="homeAccordion2Tags"></div>
+                            
+                            <div class="col-md-4"><label class="form-label">Accordion 3 Title</label><input type="text" class="form-control" id="homeAccordion3Title"></div>
+                            <div class="col-md-8"><label class="form-label">Accordion 3 Body</label><textarea class="form-control" rows="3" id="homeAccordion3Body"></textarea></div>
+                            <div class="col-12"><label class="form-label">Accordion 3 Tags</label><input type="text" class="form-control" id="homeAccordion3Tags"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel-card mt-4">
+                    <div class="panel-header"><h5><i class="bi bi-megaphone-fill me-2"></i>Promo Section</h5></div>
+                    <div class="panel-body">
+                        <div class="row g-3">
+                            <div class="col-md-4"><label class="form-label">Promo Heading</label><input type="text" class="form-control" id="homePromoHeading"></div>
+                            <div class="col-md-5"><label class="form-label">Promo Description</label><input type="text" class="form-control" id="homePromoDescription"></div>
+                            <div class="col-md-3"><label class="form-label">Button Text</label><input type="text" class="form-control" id="homePromoButtonText"></div>
+                        </div>
+                    </div>
+                </div>
+                <button class="btn btn-save mt-3" onclick="savePageContent('home')"><i class="bi bi-check-lg me-2"></i>Save Home Page</button>
+            </section>
+
+            <!-- SECTION 6: ABOUT PAGE CONTENT -->
+            <section class="content-section" id="section-aboutpage">
+                <h2 class="page-title mb-4">About Page Content</h2>
+                <div class="panel-card">
+                    <div class="panel-header"><h5><i class="bi bi-info-circle-fill me-2"></i>About Section</h5></div>
+                    <div class="panel-body">
+                        <div class="row g-3">
+                            <div class="col-12"><label class="form-label">About Description</label><textarea class="form-control" rows="4" id="aboutDescription"></textarea></div>
+                            <div class="col-md-6"><label class="form-label">Vision Statement</label><textarea class="form-control" rows="4" id="aboutVision"></textarea></div>
+                            <div class="col-md-6"><label class="form-label">Mission Statement</label><textarea class="form-control" rows="4" id="aboutMission"></textarea></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel-card mt-4">
+                    <div class="panel-header"><h5><i class="bi bi-star-fill me-2"></i>What We Do Items</h5></div>
+                    <div class="panel-body">
+                        <div class="row g-3">
+                            <div class="col-md-4"><label class="form-label">Item 1 Title</label><input type="text" class="form-control" id="aboutWhatWeDo1Title"></div>
+                            <div class="col-md-8"><label class="form-label">Item 1 Description</label><input type="text" class="form-control" id="aboutWhatWeDo1Desc"></div>
+                            <div class="col-md-4"><label class="form-label">Item 2 Title</label><input type="text" class="form-control" id="aboutWhatWeDo2Title"></div>
+                            <div class="col-md-8"><label class="form-label">Item 2 Description</label><input type="text" class="form-control" id="aboutWhatWeDo2Desc"></div>
+                            <div class="col-md-4"><label class="form-label">Item 3 Title</label><input type="text" class="form-control" id="aboutWhatWeDo3Title"></div>
+                            <div class="col-md-8"><label class="form-label">Item 3 Description</label><input type="text" class="form-control" id="aboutWhatWeDo3Desc"></div>
+                            <div class="col-md-4"><label class="form-label">Item 4 Title</label><input type="text" class="form-control" id="aboutWhatWeDo4Title"></div>
+                            <div class="col-md-8"><label class="form-label">Item 4 Description</label><input type="text" class="form-control" id="aboutWhatWeDo4Desc"></div>
+                            <div class="col-md-4"><label class="form-label">Item 5 Title</label><input type="text" class="form-control" id="aboutWhatWeDo5Title"></div>
+                            <div class="col-md-8"><label class="form-label">Item 5 Description</label><input type="text" class="form-control" id="aboutWhatWeDo5Desc"></div>
+                            <div class="col-md-4"><label class="form-label">Item 6 Title</label><input type="text" class="form-control" id="aboutWhatWeDo6Title"></div>
+                            <div class="col-md-8"><label class="form-label">Item 6 Description</label><input type="text" class="form-control" id="aboutWhatWeDo6Desc"></div>
+                        </div>
+                    </div>
+                </div>
+                <button class="btn btn-save mt-3" onclick="savePageContent('about')"><i class="bi bi-check-lg me-2"></i>Save About Page</button>
+            </section>
+
+            <!-- SECTION 7: MESSAGES -->
+            <section class="content-section" id="section-messages">
+                <h2 class="page-title mb-4">Contact Messages</h2>
+                <div class="panel-card">
+                    <div class="table-responsive">
+                        <table class="table admin-table">
+                            <thead><tr><th>Sender</th><th>Subject</th><th>Message Preview</th><th>Date</th><th>Status</th><th>Actions</th></tr></thead>
+                            <tbody id="messagesTableBody"><tr><td colspan="6" class="text-center py-4 text-muted">Loading...</td></tr></tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 8: SETTINGS -->
+            <section class="content-section" id="section-settings">
+                <h2 class="page-title mb-4">Admin Settings</h2>
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="panel-card">
+                            <div class="panel-header"><h5><i class="bi bi-key me-2"></i>Change Password</h5></div>
+                            <div class="panel-body">
+                                <div class="mb-3"><label class="form-label">Current Password</label><input type="password" class="form-control" id="currentPass"></div>
+                                <div class="mb-3"><label class="form-label">New Password</label><input type="password" class="form-control" id="newPass"></div>
+                                <div class="mb-3"><label class="form-label">Confirm New Password</label><input type="password" class="form-control" id="confirmPass"></div>
+                                <button class="btn btn-save" onclick="changePassword()"><i class="bi bi-check-lg me-2"></i>Update Password</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="panel-card">
+                            <div class="panel-header"><h5><i class="bi bi-database me-2"></i>Data Management</h5></div>
+                            <div class="panel-body">
+                                <button class="btn btn-outline-primary w-100 mb-2" onclick="exportData()"><i class="bi bi-download me-2"></i>Export Data (JSON)</button>
+                                <button class="btn btn-outline-success w-100 mb-2" onclick="document.getElementById('importFile').click()"><i class="bi bi-upload me-2"></i>Import Data</button>
+                                <input type="file" id="importFile" accept=".json" style="display:none" onchange="importData(this)">
+                                <button class="btn btn-outline-danger w-100" onclick="resetData()"><i class="bi bi-trash me-2"></i>Reset All Data</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- MODALS -->
+    <!-- News Modal -->
+    <div class="modal fade" id="newsModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header"><h5 class="modal-title" id="newsModalTitle">Add News Article</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+                <div class="modal-body">
+                    <form id="newsForm">
+                        <input type="hidden" id="newsId">
+                        <div class="row g-3">
+                            <div class="col-md-8"><label class="form-label">Title</label><input type="text" class="form-control" id="newsTitle" required></div>
+                            <div class="col-md-4"><label class="form-label">Category</label><select class="form-control" id="newsCategory"><option value="events">Events</option><option value="announcements">Announcements</option><option value="achievements">Achievements</option></select></div>
+                            <div class="col-md-6"><label class="form-label">Date</label><input type="date" class="form-control" id="newsDate" required></div>
+                            <div class="col-md-6"><label class="form-label">Image URL</label><input type="text" class="form-control" id="newsImage" placeholder="ok.jpg or URL"></div>
+                            <div class="col-12"><label class="form-label">Summary</label><textarea class="form-control" rows="2" id="newsSummary" required></textarea></div>
+                            <div class="col-12"><label class="form-label">Full Content</label><textarea class="form-control" rows="6" id="newsContent" required></textarea></div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button><button type="button" class="btn btn-primary" onclick="saveNews()"><i class="bi bi-check-lg me-2"></i>Save Article</button></div>
+            </div>
+        </div>
+    </div>
+
+  <!-- Officer Modal -->
+<div class="modal fade" id="officerModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="officerModalTitle">Add Officer</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <form id="officerForm">
+                    <input type="hidden" id="officerId">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="officerName" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Position</label>
+                            <input type="text" class="form-control" id="officerPosition" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Year Level</label>
+                            <input type="text" class="form-control" id="officerYear" placeholder="e.g. 3rd Year BSIT">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Image URL</label>
+                            <input type="text" class="form-control" id="officerImage" placeholder="img-president.jpg">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Facebook URL</label>
+                            <input type="text" class="form-control" id="officerFacebook" placeholder="https://facebook.com/username">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" id="officerEmail" placeholder="email@gmail.com">
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">Speech / Quote</label>
+                            <textarea class="form-control" rows="3" id="officerSpeech"></textarea>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">About</label>
+                            <textarea class="form-control" rows="3" id="officerAbout"></textarea>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">Achievements</label>
+                            <textarea class="form-control" rows="2" id="officerAchievements"></textarea>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                <button type="button" class="btn btn-primary" onclick="saveOfficer()">
+                    <i class="bi bi-check-lg me-2"></i>Save Officer
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- Publication Modal -->
+    <div class="modal fade" id="publicationModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header"><h5 class="modal-title" id="publicationModalTitle">Add Publication</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+                <div class="modal-body">
+                    <form id="publicationForm">
+                        <input type="hidden" id="publicationId">
+                        <div class="row g-3">
+                            <div class="col-md-8"><label class="form-label">Title</label><input type="text" class="form-control" id="publicationTitle" required></div>
+                            <div class="col-md-4"><label class="form-label">Category</label><input type="text" class="form-control" id="publicationCategory" placeholder="e.g. INFORMATION MANAGEMENT" required></div>
+                            <div class="col-md-6"><label class="form-label">Author</label><input type="text" class="form-control" id="publicationAuthor" placeholder="e.g. Juan Dela Cruz, 3rd Year BSIT" required></div>
+                            <div class="col-md-6"><label class="form-label">Date</label><input type="date" class="form-control" id="publicationDate" required></div>
+                            <div class="col-12"><label class="form-label">Image URL</label><input type="text" class="form-control" id="publicationImage" placeholder="img-article-1.jpg"></div>
+                            <div class="col-12"><label class="form-label">Excerpt</label><textarea class="form-control" rows="2" id="publicationExcerpt" required></textarea></div>
+                            <div class="col-12"><label class="form-label">Full Content</label><textarea class="form-control" rows="6" id="publicationContent" required></textarea></div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button><button type="button" class="btn btn-primary" onclick="savePublication()"><i class="bi bi-check-lg me-2"></i>Save Publication</button></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 9999;">
+        <div id="adminToast" class="toast" role="alert">
+            <div class="toast-header"><i class="bi bi-info-circle-fill me-2 text-primary"></i><strong class="me-auto">SCIT Admin</strong><small>Just now</small><button type="button" class="btn-close" data-bs-dismiss="toast"></button></div>
+            <div class="toast-body" id="toastMessage">Action completed.</div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="data.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>

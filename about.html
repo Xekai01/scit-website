@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - SCIT Student Council of Information Technology</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="about.css">
+</head>
+<body>
+
+    <!-- ══ NAVBAR ══ -->
+    <nav class="navbar navbar-expand-lg poly-navbar">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="home.html">
+            <img src="scitlogo.jpg" alt="Logo" width="90" height="90" style="object-fit:contain;">
+            <span>PCDS SCIT - Student Council<br>of Information Technology</span>
+        </a>
+        <button class="navbar-toggler border-light" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainMenu">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        News <i class="bi bi-chevron-down"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="news.html">All News</a></li>
+                        <li><a class="dropdown-item" href="news.html?category=announcements">Announcements</a></li>
+                        <li><a class="dropdown-item" href="news.html?category=events">Events</a></li>
+                        <li><a class="dropdown-item" href="news.html?category=achievements">Achievements</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="officers.html">Officers</a></li>
+                <li class="nav-item"><a class="nav-link" href="program.html">Program</a></li>
+                <li class="nav-item"><a class="nav-link" href="publications.html">Publications</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+            <form class="d-flex" role="search" onsubmit="event.preventDefault(); openSearchModal();">
+                <input class="form-control search-input" type="search" placeholder="Search...">
+                <button class="search-btn" type="button" onclick="openSearchModal()"><i class="bi bi-search"></i></button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+    <!-- ══ PAGE BANNER ══ -->
+    <div class="page-banner">
+        <div class="container">
+            <h1>About SCIT</h1>
+            <p>Learn about our history, mission, and the people behind the Student Council of Information Technology</p>
+        </div>
+    </div>
+
+    <!-- ══ WHO WE ARE ══ -->
+    <div class="container mt-5 mb-4">
+        <h2 class="section-title text-center mb-2">Who We <span>Are</span></h2>
+        <p class="section-subtitle text-center">
+            The Student Council of Information Technology (SCIT) is the official student governing body
+            for all IT-related programs at the Polytechnic College of Davao del Sur.
+        </p>
+
+        <div class="row g-4 align-items-center mb-5">
+            <div class="col-lg-6">
+                <div class="info-block h-100">
+                    <h5><i class="bi bi-info-circle-fill"></i> About SCIT</h5>
+                    <p>
+                        Founded in 2015, SCIT has grown from a small group of passionate IT students into one of the most
+                        active and influential student organizations in the Polytechnic College of Davao del Sur. We represent
+                        over 500 students across all year levels of the BSIT program and serve as the bridge between the student
+                        body, faculty, and administration.
+                    </p>
+                    <p>
+                        Our council is composed of elected student leaders who are dedicated to academic excellence,
+                        professional development, and community service. We organize events, workshops, competitions,
+                        and outreach programs that enrich the student experience and prepare our members for successful
+                        careers in the technology industry.
+                    </p>
+                    <p>
+                        SCIT operates under the guidance of faculty advisers and in partnership with local tech companies,
+                        government agencies, and non-profit organizations. Together, we create opportunities for learning,
+                        networking, and making a positive impact on society.
+                    </p>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="img-gallery" style="grid-template-columns: repeat(2, 1fr);">
+                    <img src="making the world.jpg" alt="SCIT Activity 1" onclick="openLightbox(this.src)" onerror="this.src='https://placehold.co/400x300/0ea5e9/ffffff?text=SCIT+Photo+1'">
+                    <img src="scit4.png" alt="SCIT Activity 2" onclick="openLightbox(this.src)" onerror="this.src='https://placehold.co/400x300/0ea5e9/ffffff?text=SCIT+Photo+2'">
+                    <img src="scit2.jpg" alt="SCIT Activity 3" onclick="openLightbox(this.src)" onerror="this.src='https://placehold.co/400x300/0ea5e9/ffffff?text=SCIT+Photo+3'">
+                    <img src="scit o.jpg" alt="SCIT Activity 4" onclick="openLightbox(this.src)" onerror="this.src='https://placehold.co/400x300/0ea5e9/ffffff?text=SCIT+Photo+4'">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══ MISSION & VISION ══ -->
+    <div class="container mb-5">
+        <h2 class="section-title text-center mb-2">Vision <span>&</span> Mission</h2>
+        <p class="section-subtitle text-center">Click each card to reveal our guiding principles</p>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                
+
+                <!-- Vision -->
+                <div class="custom-card" data-bs-toggle="collapse" data-bs-target="#collapseVision" aria-expanded="false">
+                    <div class="arrow-circle"><i class="bi bi-chevron-right"></i></div>
+                    <div class="card-title">Vision</div>
+                </div>
+                <div class="collapse" id="collapseVision">
+                    <div class="custom-card-body">
+                        To be a leading educational institution in Southern Philippines, maximizing human potential through excellence, innovation, and holistic development, while embracing international collaboration and advancements in digital technology.
+
+                    </div>
+                </div>
+                <!-- Mission -->
+                <div class="custom-card" data-bs-toggle="collapse" data-bs-target="#collapseMission" aria-expanded="false">
+                    <div class="arrow-circle"><i class="bi bi-chevron-right"></i></div>
+                    <div class="card-title">Mission</div>
+                </div>
+                <div class="collapse" id="collapseMission">
+                    <div class="custom-card-body">
+                        The Polytechnic College of Davao del Sur, Inc. is committed to educational excellence through research, instruction, and community extension that is accessible to all and responsive to global trends. The institution embraces digitalization and fosters international collaboration to prepare students for a globally competitive environment.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══ WHAT WE DO ══ -->
+    <div class="container mb-5">
+        <h2 class="section-title text-center mb-2">What We <span>Do</span></h2>
+        <p class="section-subtitle text-center">Click each item to learn more about our initiatives</p>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <!-- Academic Support -->
+                <div class="custom-card" data-bs-toggle="collapse" data-bs-target="#collapseAcademic" aria-expanded="false">
+                    <div class="arrow-circle"><i class="bi bi-chevron-right"></i></div>
+                    <div class="card-title">Academic Support</div>
+                </div>
+                <div class="collapse" id="collapseAcademic">
+                    <div class="custom-card-body">
+                        We organize tutoring sessions, study groups, and review classes to help students excel in their coursework. Peer mentoring connects upperclassmen with freshmen for guidance.
+                    </div>
+                </div>
+
+                <!-- Tech Competitions -->
+                <div class="custom-card" data-bs-toggle="collapse" data-bs-target="#collapseTech" aria-expanded="false">
+                    <div class="arrow-circle"><i class="bi bi-chevron-right"></i></div>
+                    <div class="card-title">Tech Competitions</div>
+                </div>
+                <div class="collapse" id="collapseTech">
+                    <div class="custom-card-body">
+                        From hackathons to programming contests, we provide platforms for students to showcase their skills, win prizes, and gain recognition in the tech community.
+                    </div>
+                </div>
+
+                <!-- Career Development -->
+                <div class="custom-card" data-bs-toggle="collapse" data-bs-target="#collapseCareer" aria-expanded="false">
+                    <div class="arrow-circle"><i class="bi bi-chevron-right"></i></div>
+                    <div class="card-title">Career Development</div>
+                </div>
+                <div class="collapse" id="collapseCareer">
+                    <div class="custom-card-body">
+                        Resume workshops, mock interviews, career fairs, and company visits prepare students for the professional world and connect them with potential employers.
+                    </div>
+                </div>
+
+                <!-- Community Service -->
+                <div class="custom-card" data-bs-toggle="collapse" data-bs-target="#collapseCommunity" aria-expanded="false">
+                    <div class="arrow-circle"><i class="bi bi-chevron-right"></i></div>
+                    <div class="card-title">Community Service</div>
+                </div>
+                <div class="collapse" id="collapseCommunity">
+                    <div class="custom-card-body">
+                        Our outreach programs bring digital literacy to underserved communities, repair computers for local schools, and volunteer for environmental causes.
+                    </div>
+                </div>
+
+                <!-- Leadership Training -->
+                <div class="custom-card" data-bs-toggle="collapse" data-bs-target="#collapseLeadership" aria-expanded="false">
+                    <div class="arrow-circle"><i class="bi bi-chevron-right"></i></div>
+                    <div class="card-title">Leadership Training</div>
+                </div>
+                <div class="collapse" id="collapseLeadership">
+                    <div class="custom-card-body">
+                        We conduct seminars on public speaking, project management, team building, and organizational skills to develop the next generation of tech leaders.
+                    </div>
+                </div>
+
+                <!-- Innovation Hub -->
+                <div class="custom-card" data-bs-toggle="collapse" data-bs-target="#collapseInnovation" aria-expanded="false">
+                    <div class="arrow-circle"><i class="bi bi-chevron-right"></i></div>
+                    <div class="card-title">Innovation Hub</div>
+                </div>
+                <div class="collapse" id="collapseInnovation">
+                    <div class="custom-card-body">
+                        Our innovation lab provides access to IoT devices, 3D printers, and cloud resources. Students can experiment, build prototypes, and turn ideas into reality.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══ LIGHTBOX MODAL ══ -->
+    <div class="modal fade lightbox-modal" id="lightboxModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content" style="background:transparent; border:none;">
+                <div class="modal-header" style="border:none; position:absolute; top:0; right:0; z-index:10;">
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img id="lightboxImg" src="" alt="Full size">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══ UNIVERSAL SEARCH MODAL ══ -->
+    <div class="search-modal-overlay" id="searchModal">
+        <div class="search-modal-box">
+            <div class="search-modal-header">
+                <i class="bi bi-search"></i>
+                <input type="text" id="universalSearchInput" placeholder="Search news, officers, programs..." autocomplete="off">
+                <button class="search-modal-close" onclick="closeSearchModal()" aria-label="Close"><i class="bi bi-x-lg"></i></button>
+            </div>
+            <div class="search-result-count" id="searchResultCount">Type to search across all pages...</div>
+            <div class="search-results-list" id="searchResults">
+                <div class="search-empty-state">
+                    <i class="bi bi-search"></i>
+                    <p>Search for news, officers, programs, events, and more...</p>
+                    <div class="search-suggestions">
+                        <span class="search-chip" onclick="setSearchQuery('Tech Summit')">Tech Summit</span>
+                        <span class="search-chip" onclick="setSearchQuery('President')">President</span>
+                        <span class="search-chip" onclick="setSearchQuery('Hackathon')">Hackathon</span>
+                        <span class="search-chip" onclick="setSearchQuery('1st Year')">1st Year</span>
+                        <span class="search-chip" onclick="setSearchQuery('Mission')">Mission</span>
+                        <span class="search-chip" onclick="setSearchQuery('Capstone')">Capstone</span>
+                        <span class="search-chip" onclick="setSearchQuery('Google')">Google</span>
+                        <span class="search-chip" onclick="setSearchQuery('Cybersecurity')">Cybersecurity</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p class="mb-1"><strong style="color:#fff;">PCDS SCIT</strong> — Student Council of Information Technology</p>
+            <p class="mb-1"><i class="bi bi-envelope me-1"></i><a href="mailto:scitbsit1986@gmail.com">scitbsit1986@gmail.com</a></p>
+            <p class="mb-0 mt-2" style="opacity:0.6; font-size:0.78rem;">© 2025 Polytechnic College of Davao del Sur Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function openLightbox(src) {
+            document.getElementById('lightboxImg').src = src;
+            var modal = new bootstrap.Modal(document.getElementById('lightboxModal'));
+            modal.show();
+        }
+
+        function openSearchModal() {
+            document.getElementById('searchModal').classList.add('active');
+            setTimeout(() => document.getElementById('universalSearchInput').focus(), 100);
+        }
+
+        function closeSearchModal() {
+            document.getElementById('searchModal').classList.remove('active');
+        }
+
+        function setSearchQuery(q) {
+            document.getElementById('universalSearchInput').value = q;
+        }
+
+        // Close search modal on Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') closeSearchModal();
+        });
+
+        // Close search modal when clicking overlay background
+        document.getElementById('searchModal').addEventListener('click', function(e) {
+            if (e.target === this) closeSearchModal();
+        });
+    </script>
+    <script src="data.js"></script>
+    <script src="search.js"></script>
+    <script src="contact.js"></script>
+</body>
+</html>

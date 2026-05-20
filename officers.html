@@ -1,0 +1,1490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCIT Officers - Student Council of Information Technology</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="officers.css">
+</head>
+<body>
+
+    <!-- ══ NAVBAR ══ -->
+    <nav class="navbar navbar-expand-lg poly-navbar">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="home.html">
+            <img src="scitlogo.jpg" alt="Logo" width="90" height="90" style="object-fit:contain;">
+            <span>PCDS SCIT - Student Council<br>of Information Technology</span>
+        </a>
+        <button class="navbar-toggler border-light" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainMenu">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        News <i class="bi bi-chevron-down"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="news.html">All News</a></li>
+                        <li><a class="dropdown-item" href="news.html?category=announcements">Announcements</a></li>
+                        <li><a class="dropdown-item" href="news.html?category=events">Events</a></li>
+                        <li><a class="dropdown-item" href="news.html?category=achievements">Achievements</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link active" href="officers.html">Officers</a></li>
+                <li class="nav-item"><a class="nav-link" href="program.html">Program</a></li>
+                <li class="nav-item"><a class="nav-link" href="publications.html">Publications</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+            <form class="d-flex" role="search" onsubmit="event.preventDefault();">
+                <input class="form-control search-input" type="search" placeholder="Search...">
+                <button class="search-btn" type="button"><i class="bi bi-search"></i></button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+    <!-- ══ PAGE BANNER ══ -->
+    <div class="page-banner">
+        <div class="container">
+            <h1>SCIT Officers</h1>
+            <p>Meet the student leaders guiding SCIT for A.Y. 2025–2026</p>
+        </div>
+    </div>
+
+    <!-- ══ PRESIDENT (Featured horizontal card like JP Connect Moderator) ══ -->
+    <div class="container mt-4 mb-4">
+        <h2 class="section-title mb-3"></i>President</h2>
+
+        <div class="officer-featured-card" data-bs-toggle="modal" data-bs-target="#modalOfficer1">
+            <div class="officer-featured-header">
+                <img src="img-president.jpg" alt="President" class="officer-featured-photo lightbox-trigger" data-img="img-president.jpg" data-fallback="president.jpg" onerror="this.src='president.jpg'">
+                <div class="officer-featured-identity">
+                    <span class="officer-role-badge badge-featured">PRESIDENT</span>
+                    <h3>Ravenala L. Regidor</h3>
+                    <p class="officer-featured-dept">3rd Year BSIT Student</p>
+                </div>
+            </div>
+            <div class="officer-featured-body">
+                <div class="officer-featured-links">
+                    <a href="https://www.facebook.com/ARegidor?rdid=zxkGMqsIIulNBJMN&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1B8dfq7H6V%2F#" target="_blank" onclick="event.stopPropagation();"><i class="bi bi-facebook"></i> Facebook</a>
+                    <a href="mailto:scitbsit1986@gmail.com" onclick="event.stopPropagation();"><i class="bi bi-envelope-fill"></i> Gmail</a>
+                </div>
+                <div class="officer-featured-motto">
+                    <i class="bi bi-quote"></i>
+                    <p>"Leadership is not about being in charge. It is about taking care of those in your charge."</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══ EXECUTIVE OFFICERS (JP Connect style grid) ══ -->
+    <div class="container mb-5">
+        <h2 class="section-title mb-3"></i>Executive <span>Officers</span></h2>
+
+        <div class="officer-grid">
+
+            <!-- Vice President -->
+            <div class="officer-grid-card" data-bs-toggle="modal" data-bs-target="#modalOfficer2">
+                <div class="officer-grid-top">
+                    <img src="img-vice-president.jpg" alt="Vice President" class="officer-grid-photo lightbox-trigger" data-img="img-vice-president.jpg" data-fallback="vice-president.jpg" onerror="this.src='vice-president.jpg'">
+                    <div class="officer-grid-identity">
+                        <span class="officer-role-badge">VICE PRESIDENT</span>
+                        <h4>Mary Chielo D. Palamos</h4>
+                        <p class="officer-grid-dept">3rd Year BSIT Student</p>
+                    </div>
+                </div>
+                <div class="officer-grid-body">
+                    <div class="officer-grid-links">
+                        <a href="https://www.facebook.com/mrychlo.jne?rdid=dNP13JsjszcKUtw6&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1Hy8Gui1Sn#" target="_blank" onclick="event.stopPropagation();"><i class="bi bi-facebook"></i> Facebook</a>
+                        <a href="mailto:scitbsit1986@gmail.com" onclick="event.stopPropagation();"><i class="bi bi-envelope-fill"></i> Gmail</a>
+                    </div>
+                    <div class="officer-grid-motto">
+                        <i class="bi bi-quote"></i>
+                        <p>"A great leader inspires others to dream more, learn more, do more, and become more."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Secretary -->
+            <div class="officer-grid-card" data-bs-toggle="modal" data-bs-target="#modalOfficer3">
+                <div class="officer-grid-top">
+                    <img src="img-secretary.jpg" alt="Secretary" class="officer-grid-photo lightbox-trigger" data-img="img-secretary.jpg" data-fallback="secretary.jpg" onerror="this.src='secretary.jpg'">
+                    <div class="officer-grid-identity">
+                        <span class="officer-role-badge">SECRETARY</span>
+                        <h4>Keilah T. Capiña</h4>
+                        <p class="officer-grid-dept">3rd Year BSIT Student</p>
+                    </div>
+                </div>
+                <div class="officer-grid-body">
+                    <div class="officer-grid-links">
+                        <a href="https://www.facebook.com/kielah.capina.7?rdid=hMbL2gMqg2uiEtr7&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1CNdP1HUAn#" target="_blank" onclick="event.stopPropagation();"><i class="bi bi-facebook"></i> Facebook</a>
+                        <a href="mailto:scitbsit1986@gmail.com" onclick="event.stopPropagation();"><i class="bi bi-envelope-fill"></i> Gmail</a>
+                    </div>
+                    <div class="officer-grid-motto">
+                        <i class="bi bi-quote"></i>
+                        <p>"Organization is the foundation of every successful endeavor."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Internal Treasurer -->
+            <div class="officer-grid-card" data-bs-toggle="modal" data-bs-target="#modalOfficer4">
+                <div class="officer-grid-top">
+                    <img src="img-internal-treasurer.jpg" alt="Internal Treasurer" class="officer-grid-photo lightbox-trigger" data-img="img-internal-treasurer.jpg" data-fallback="internal-treasurer.jpg" onerror="this.src='internal-treasurer.jpg'">
+                    <div class="officer-grid-identity">
+                        <span class="officer-role-badge">INTERNAL TREASURER</span>
+                        <h4>Teodelyn P. Escaño</h4>
+                        <p class="officer-grid-dept">3rd Year BSIT Student</p>
+                    </div>
+                </div>
+                <div class="officer-grid-body">
+                    <div class="officer-grid-links">
+                        <a href="https://www.facebook.com/john.escano.946?rdid=EcbghXdlJEETjEJP&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1CiyYqRimV%2F#" target="_blank" onclick="event.stopPropagation();"><i class="bi bi-facebook"></i> Facebook</a>
+                        <a href="mailto:scitbsit1986@gmail.com" onclick="event.stopPropagation();"><i class="bi bi-envelope-fill"></i> Gmail</a>
+                    </div>
+                    <div class="officer-grid-motto">
+                        <i class="bi bi-quote"></i>
+                        <p>"Every peso entrusted to SCIT is a peso invested in our future."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- External Treasurer -->
+            <div class="officer-grid-card" data-bs-toggle="modal" data-bs-target="#modalOfficer5">
+                <div class="officer-grid-top">
+                    <img src="img-external-treasurer.jpg" alt="External Treasurer" class="officer-grid-photo lightbox-trigger" data-img="img-external-treasurer.jpg" data-fallback="external-treasurer.jpg" onerror="this.src='external-treasurer.jpg'">
+                    <div class="officer-grid-identity">
+                        <span class="officer-role-badge">EXTERNAL TREASURER</span>
+                        <h4>Sheihenle M. Tampon</h4>
+                        <p class="officer-grid-dept">3rd Year BSIT Student</p>
+                    </div>
+                </div>
+                <div class="officer-grid-body">
+                    <div class="officer-grid-links">
+                        <a href="https://www.facebook.com/pastil.ni.ate.beh?rdid=l8mBCBgIWEvZXs25&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1LCE1G1khF%2F#" target="_blank" onclick="event.stopPropagation();"><i class="bi bi-facebook"></i> Facebook</a>
+                        <a href="mailto:scitbsit1986@gmail.com" onclick="event.stopPropagation();"><i class="bi bi-envelope-fill"></i> Gmail</a>
+                    </div>
+                    <div class="officer-grid-motto">
+                        <i class="bi bi-quote"></i>
+                        <p>"Building relationships is just as important as building code."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Internal Auditor -->
+            <div class="officer-grid-card" data-bs-toggle="modal" data-bs-target="#modalOfficer6">
+                <div class="officer-grid-top">
+                    <img src="img-internal-auditor.jpg" alt="Internal Auditor" class="officer-grid-photo lightbox-trigger" data-img="img-internal-auditor.jpg" data-fallback="internal-auditor.jpg" onerror="this.src='internal-auditor.jpg'">
+                    <div class="officer-grid-identity">
+                        <span class="officer-role-badge">INTERNAL AUDITOR</span>
+                        <h4>Angel Indira S. Guiritan</h4>
+                        <p class="officer-grid-dept">2nd Year BSIT Student</p>
+                    </div>
+                </div>
+                <div class="officer-grid-body">
+                    <div class="officer-grid-links">
+                        <a href="https://www.facebook.com/andyndraa?rdid=ArbyUbmvIZs1YgKW&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F18vBgUPpHs%2F#" target="_blank" onclick="event.stopPropagation();"><i class="bi bi-facebook"></i> Facebook</a>
+                        <a href="mailto:scitbsit1986@gmail.com" onclick="event.stopPropagation();"><i class="bi bi-envelope-fill"></i> Gmail</a>
+                    </div>
+                    <div class="officer-grid-motto">
+                        <i class="bi bi-quote"></i>
+                        <p>"Integrity is doing the right thing, even when no one is watching."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- External Auditor -->
+            <div class="officer-grid-card" data-bs-toggle="modal" data-bs-target="#modalOfficer7">
+                <div class="officer-grid-top">
+                    <img src="img-external-auditor.jpg" alt="External Auditor" class="officer-grid-photo lightbox-trigger" data-img="img-external-auditor.jpg" data-fallback="external-auditor.jpg" onerror="this.src='external-auditor.jpg'">
+                    <div class="officer-grid-identity">
+                        <span class="officer-role-badge">EXTERNAL AUDITOR</span>
+                        <h4>Prince Jerald E. Ubas</h4>
+                        <p class="officer-grid-dept">3rd Year BSIT Student</p>
+                    </div>
+                </div>
+                <div class="officer-grid-body">
+                    <div class="officer-grid-links">
+                        <a href="https://www.facebook.com/pejay.ubas?rdid=MfAgCwLivlNK3HHG&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F14cdEwUNfpB%2F#" target="_blank" onclick="event.stopPropagation();"><i class="bi bi-facebook"></i> Facebook</a>
+                        <a href="mailto:scitbsit1986@gmail.com" onclick="event.stopPropagation();"><i class="bi bi-envelope-fill"></i> Gmail</a>
+                    </div>
+                    <div class="officer-grid-motto">
+                        <i class="bi bi-quote"></i>
+                        <p>"Accountability is the glue that binds commitment to results."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Public Information Officer -->
+            <div class="officer-grid-card" data-bs-toggle="modal" data-bs-target="#modalOfficer8">
+                <div class="officer-grid-top">
+                    <img src="img-p.i.o.jpg" alt="PIO" class="officer-grid-photo lightbox-trigger" data-img="img-p.i.o.jpg" data-fallback="p.i.o.jpg" onerror="this.src='p.i.o.jpg'">
+                    <div class="officer-grid-identity">
+                        <span class="officer-role-badge">PUBLIC INFORMATION OFFICER</span>
+                        <h4>Nor-Ain E. Sampiano</h4>
+                        <p class="officer-grid-dept">3rd Year BSIT Student</p>
+                    </div>
+                </div>
+                <div class="officer-grid-body">
+                    <div class="officer-grid-links">
+                        <a href="https://www.facebook.com/ainsampiano?rdid=M6eJlvwfoOzGdfLv&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F18SKumGvA3%2F#" target="_blank" onclick="event.stopPropagation();"><i class="bi bi-facebook"></i> Facebook</a>
+                        <a href="mailto:scitbsit1986@gmail.com" onclick="event.stopPropagation();"><i class="bi bi-envelope-fill"></i> Gmail</a>
+                    </div>
+                    <div class="officer-grid-motto">
+                        <i class="bi bi-quote"></i>
+                        <p>"Information is power, but only when it reaches the right people at the right time."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Officer 9: Assistant Secretary -->
+            <div class="officer-grid-card" data-bs-toggle="modal" data-bs-target="#modalOfficer9">
+                <div class="officer-grid-top">
+                    <img src="1styearA-rep.jpg" alt="1ST Year A Representative" class="officer-grid-photo lightbox-trigger" data-img="img-officer-9.jpg" onerror="this.src='https://ui-avatars.com/api/?name=AS&background=0ea5e9&color=fff&size=200'">
+                    <div class="officer-grid-identity">
+                        <span class="officer-role-badge">1ST YEAR A REPRESENTATIVE</span>
+                        <h4>Kurt Jefferson Roble</h4>
+                        <p class="officer-grid-dept">1ST Year BSIT Student</p>
+                    </div>
+                </div>
+                <div class="officer-grid-body">
+                    <div class="officer-grid-links">
+                        <a href="https://www.facebook.com/jefferson.s.roble.7?rdid=qtmYaXHgyMIU3oKY&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F18V6XvfRCb%2F#" target="_blank" onclick="event.stopPropagation();"><i class="bi bi-facebook"></i> Facebook</a>
+                        <a href="mailto:scitbsit1986@gmail.com" onclick="event.stopPropagation();"><i class="bi bi-envelope-fill"></i> Gmail</a>
+                    </div>
+                    <div class="officer-grid-motto">
+                        <i class="bi bi-quote"></i>
+                        <p>"Every detail matters in building a stronger organization."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Officer 10: Business Manager -->
+            <div class="officer-grid-card" data-bs-toggle="modal" data-bs-target="#modalOfficer10">
+                <div class="officer-grid-top">
+                    <img src="1styearA-p.m.jpg" alt="1st Year A Peace Maker" class="officer-grid-photo lightbox-trigger" data-img="img-officer-10.jpg" onerror="this.src='https://ui-avatars.com/api/?name=BM&background=0ea5e9&color=fff&size=200'">
+                    <div class="officer-grid-identity">
+                        <span class="officer-role-badge">1ST YEAR A PEACE MAKER</span>
+                        <h4>Bryan Kent G. Dela Cerna</h4>
+                        <p class="officer-grid-dept">1st Year BSIT Student</p>
+                    </div>
+                </div>
+                <div class="officer-grid-body">
+                    <div class="officer-grid-links">
+                        <a href="https://www.facebook.com/delacerna.bryankent?rdid=xJorVpJm3XITk7h7&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F18mTUZ7Ppz%2F#" target="_blank" onclick="event.stopPropagation();"><i class="bi bi-facebook"></i> Facebook</a>
+                        <a href="mailto:scitbsit1986@gmail.com" onclick="event.stopPropagation();"><i class="bi bi-envelope-fill"></i> Gmail</a>
+                    </div>
+                    <div class="officer-grid-motto">
+                        <i class="bi bi-quote"></i>
+                        <p>"Innovation and enterprise go hand in hand."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Officer 11: 1st Year Representative -->
+            <div class="officer-grid-card" data-bs-toggle="modal" data-bs-target="#modalOfficer11">
+                <div class="officer-grid-top">
+                    <img src="1styearB-rep.jpg" alt="1st Year B Representative" class="officer-grid-photo lightbox-trigger" data-img="img-officer-11.jpg" onerror="this.src='https://ui-avatars.com/api/?name=1R&background=0ea5e9&color=fff&size=200'">
+                    <div class="officer-grid-identity">
+                        <span class="officer-role-badge">1ST YEAR B REPRESENTATIVE</span>
+                        <h4>Rhina Mae P. Ponsica</h4>
+                        <p class="officer-grid-dept">1st Year BSIT Student</p>
+                    </div>
+                </div>
+                <div class="officer-grid-body">
+                    <div class="officer-grid-links">
+                        <a href="https://www.facebook.com/maeponsica18?rdid=swZTRd8rGfdlWPFI&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1CtzHVLWGs%2F#" target="_blank" onclick="event.stopPropagation();"><i class="bi bi-facebook"></i> Facebook</a>
+                        <a href="mailto:scitbsit1986@gmail.com" onclick="event.stopPropagation();"><i class="bi bi-envelope-fill"></i> Gmail</a>
+                    </div>
+                    <div class="officer-grid-motto">
+                        <i class="bi bi-quote"></i>
+                        <p>"Every journey begins with a single step."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Officer 12: 2nd Year Representative -->
+            <div class="officer-grid-card" data-bs-toggle="modal" data-bs-target="#modalOfficer12">
+                <div class="officer-grid-top">
+                    <img src="1styearB-p.m.jpg" alt="1st Year Peace Maker" class="officer-grid-photo lightbox-trigger" data-img="img-officer-12.jpg" onerror="this.src='https://ui-avatars.com/api/?name=2R&background=0ea5e9&color=fff&size=200'">
+                    <div class="officer-grid-identity">
+                        <span class="officer-role-badge">1ST YEAR B PEACE MAKER</span>
+                        <h4>Romeo II H. Gica</h4>
+                        <p class="officer-grid-dept">1st Year BSIT Student</p>
+                    </div>
+                </div>
+                <div class="officer-grid-body">
+                    <div class="officer-grid-links">
+                        <a href="https://www.facebook.com/azihibaya?rdid=URgGwWyFGVrdaqLz&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F18fp3TU8VX%2F#" target="_blank" onclick="event.stopPropagation();"><i class="bi bi-facebook"></i> Facebook</a>
+                        <a href="mailto:scitbsit1986@gmail.com" onclick="event.stopPropagation();"><i class="bi bi-envelope-fill"></i> Gmail</a>
+                    </div>
+                    <div class="officer-grid-motto">
+                        <i class="bi bi-quote"></i>
+                        <p>"Growth comes from embracing every challenge."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Officer 13: 3rd Year Representative -->
+            <div class="officer-grid-card" data-bs-toggle="modal" data-bs-target="#modalOfficer13">
+                <div class="officer-grid-top">
+                    <img src="2ndyearA-rep.jpg" alt="2nd Year Representative" class="officer-grid-photo lightbox-trigger" data-img="img-officer-13.jpg" onerror="this.src='https://ui-avatars.com/api/?name=3R&background=0ea5e9&color=fff&size=200'">
+                    <div class="officer-grid-identity">
+                        <span class="officer-role-badge">2ND YEAR A REPRESENTATIVE</span>
+                        <h4>John Elizer V. Juanich</h4>
+                        <p class="officer-grid-dept">2nd Year BSIT Student</p>
+                    </div>
+                </div>
+                <div class="officer-grid-body">
+                    <div class="officer-grid-links">
+                        <a href="https://www.facebook.com/johnelizer.juanich?rdid=1yPK9QnjC7GREsty&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1KV23Q75jJ%2F#" target="_blank" onclick="event.stopPropagation();"><i class="bi bi-facebook"></i> Facebook</a>
+                        <a href="mailto:scitbsit1986@gmail.com" onclick="event.stopPropagation();"><i class="bi bi-envelope-fill"></i> Gmail</a>
+                    </div>
+                    <div class="officer-grid-motto">
+                        <i class="bi bi-quote"></i>
+                        <p>"Experience is the best teacher, and service is the best practice."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Officer 14: 4th Year Representative -->
+            <div class="officer-grid-card" data-bs-toggle="modal" data-bs-target="#modalOfficer14">
+                <div class="officer-grid-top">
+                    <img src="2ndyearA-p.m.jpg" alt="2nd Year Peace Maker" class="officer-grid-photo lightbox-trigger" data-img="img-officer-14.jpg" onerror="this.src='https://ui-avatars.com/api/?name=4R&background=0ea5e9&color=fff&size=200'">
+                    <div class="officer-grid-identity">
+                        <span class="officer-role-badge">2ND YEAR B PEACE MAKER</span>
+                        <h4>Hannie Bea Q. Pepe</h4>
+                        <p class="officer-grid-dept">2nd Year BSIT Student</p>
+                    </div>
+                </div>
+                <div class="officer-grid-body">
+                    <div class="officer-grid-links">
+                        <a href="https://www.facebook.com/profile.php?id=61588806972083&rdid=Ye5Kzeu4rConWLWT&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F17qeZUQc7X%2F#" target="_blank" onclick="event.stopPropagation();"><i class="bi bi-facebook"></i> Facebook</a>
+                        <a href="mailto:scitbsit1986@gmail.com" onclick="event.stopPropagation();"><i class="bi bi-envelope-fill"></i> Gmail</a>
+                    </div>
+                    <div class="officer-grid-motto">
+                        <i class="bi bi-quote"></i>
+                        <p>"Leaving a legacy means paving the way for those who come next."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Officer 15: Academic Affairs Chair -->
+            <div class="officer-grid-card" data-bs-toggle="modal" data-bs-target="#modalOfficer15">
+                <div class="officer-grid-top">
+                    <img src="2ndyearB-rep.jpg" alt="2nd Year B Representative" class="officer-grid-photo lightbox-trigger" data-img="img-officer-15.jpg" onerror="this.src='https://ui-avatars.com/api/?name=AA&background=0ea5e9&color=fff&size=200'">
+                    <div class="officer-grid-identity">
+                        <span class="officer-role-badge">2ND YEAR B REPRESENTATIVE</span>
+                        <h4>Earl Roi B. Legazpi</h4>
+                        <p class="officer-grid-dept">2nd Year BSIT Student</p>
+                    </div>
+                </div>
+                <div class="officer-grid-body">
+                    <div class="officer-grid-links">
+                        <a href="https://www.facebook.com/earl.roi.2024?rdid=2ZkuE75ysJLqlxNi&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F17bMGd1jun%2F#" target="_blank" onclick="event.stopPropagation();"><i class="bi bi-facebook"></i> Facebook</a>
+                        <a href="mailto:scitbsit1986@gmail.com" onclick="event.stopPropagation();"><i class="bi bi-envelope-fill"></i> Gmail</a>
+                    </div>
+                    <div class="officer-grid-motto">
+                        <i class="bi bi-quote"></i>
+                        <p>"Knowledge shared is knowledge multiplied."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Officer 16: Events Coordinator -->
+            <div class="officer-grid-card" data-bs-toggle="modal" data-bs-target="#modalOfficer16">
+                <div class="officer-grid-top">
+                    <img src="2ndyear-p.m.jpg" alt="2nd Year Peace Maker" class="officer-grid-photo lightbox-trigger" data-img="img-officer-16.jpg" onerror="this.src='https://ui-avatars.com/api/?name=EC&background=0ea5e9&color=fff&size=200'">
+                    <div class="officer-grid-identity">
+                        <span class="officer-role-badge">2ND YEAR PEACE MAKER</span>
+                        <h4>Rajz Cedric Dela Cerna</h4>
+                        <p class="officer-grid-dept">2nd Year BSIT Student</p>
+                    </div>
+                </div>
+                <div class="officer-grid-body">
+                    <div class="officer-grid-links">
+                        <a href="https://www.facebook.com/rajz.cedric?rdid=NpOrSHGa09CqEwxp&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F18fMpK8Z64%2F#" target="_blank" onclick="event.stopPropagation();"><i class="bi bi-facebook"></i> Facebook</a>
+                        <a href="mailto:scitbsit1986@gmail.com" onclick="event.stopPropagation();"><i class="bi bi-envelope-fill"></i> Gmail</a>
+                    </div>
+                    <div class="officer-grid-motto">
+                        <i class="bi bi-quote"></i>
+                        <p>"Great events don't just happen — they are crafted with passion."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Officer 17: Sports Committee Chair -->
+            <div class="officer-grid-card" data-bs-toggle="modal" data-bs-target="#modalOfficer17">
+                <div class="officer-grid-top">
+                    <img src="3rdyear-rep.jpg" alt="3rd Year Representative" class="officer-grid-photo lightbox-trigger" data-img="img-officer-17.jpg" onerror="this.src='https://ui-avatars.com/api/?name=SC&background=0ea5e9&color=fff&size=200'">
+                    <div class="officer-grid-identity">
+                        <span class="officer-role-badge">3RD YEAR REPRESENTATIVE</span>
+                        <h4>AbdulHakim M. Mapandi</h4>
+                        <p class="officer-grid-dept">3rd Year BSIT Student</p>
+                    </div>
+                </div>
+                <div class="officer-grid-body">
+                    <div class="officer-grid-links">
+                        <a href="https://www.facebook.com/hakim.mapandi.2025?rdid=SZFgpK8CNpKVR07T&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1ALmX6DnjU%2F#" target="_blank" onclick="event.stopPropagation();"><i class="bi bi-facebook"></i> Facebook</a>
+                        <a href="mailto:scitbsit1986@gmail.com" onclick="event.stopPropagation();"><i class="bi bi-envelope-fill"></i> Gmail</a>
+                    </div>
+                    <div class="officer-grid-motto">
+                        <i class="bi bi-quote"></i>
+                        <p>"Teamwork makes the dream work, on and off the field."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Officer 18: Cultural Affairs Chair -->
+            <div class="officer-grid-card" data-bs-toggle="modal" data-bs-target="#modalOfficer18">
+                <div class="officer-grid-top">
+                    <img src="3rdyear-p.m.jpg" alt="3rd Year Peace Maker" class="officer-grid-photo lightbox-trigger" data-img="img-officer-18.jpg" onerror="this.src='https://ui-avatars.com/api/?name=CA&background=0ea5e9&color=fff&size=200'">
+                    <div class="officer-grid-identity">
+                        <span class="officer-role-badge">3RD YEAR PEACE MAKER</span>
+                        <h4>Benjie O. Dalmacio</h4>
+                        <p class="officer-grid-dept">3rd Year BSIT Student</p>
+                    </div>
+                </div>
+                <div class="officer-grid-body">
+                    <div class="officer-grid-links">
+                        <a href="https://www.facebook.com/dalmacio.bnj?rdid=gH9rcEMj1zl6hNyp&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1cRB5D9zXr%2F#" target="_blank" onclick="event.stopPropagation();"><i class="bi bi-facebook"></i> Facebook</a>
+                        <a href="mailto:scitbsit1986@gmail.com" onclick="event.stopPropagation();"><i class="bi bi-envelope-fill"></i> Gmail</a>
+                    </div>
+                    <div class="officer-grid-motto">
+                        <i class="bi bi-quote"></i>
+                        <p>"Diversity is our strength, culture is our identity."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Officer 19: Social Media Manager -->
+            <div class="officer-grid-card" data-bs-toggle="modal" data-bs-target="#modalOfficer19">
+                <div class="officer-grid-top">
+                    <img src="4thyear-rep.jpg" alt="4th Year Representative" class="officer-grid-photo lightbox-trigger" data-img="img-officer-19.jpg" onerror="this.src='https://ui-avatars.com/api/?name=SM&background=0ea5e9&color=fff&size=200'">
+                    <div class="officer-grid-identity">
+                        <span class="officer-role-badge">4TH YEAR REPRESENTATIVE</span>
+                        <h4>Julven Jane Librea</h4>
+                        <p class="officer-grid-dept">4th Year BSIT Student</p>
+                    </div>
+                </div>
+                <div class="officer-grid-body">
+                    <div class="officer-grid-links">
+                        <a href="https://www.facebook.com/dyulven?rdid=vKqzGoOyTGshVq6O&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1CU3y5Pjix%2F#" target="_blank" onclick="event.stopPropagation();"><i class="bi bi-facebook"></i> Facebook</a>
+                        <a href="mailto:scitbsit1986@gmail.com" onclick="event.stopPropagation();"><i class="bi bi-envelope-fill"></i> Gmail</a>
+                    </div>
+                    <div class="officer-grid-motto">
+                        <i class="bi bi-quote"></i>
+                        <p>"Every post is an opportunity to inspire and connect."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Officer 20: Logistics Officer -->
+            <div class="officer-grid-card" data-bs-toggle="modal" data-bs-target="#modalOfficer20">
+                <div class="officer-grid-top">
+                    <img src="4thyear-p.m.jpg" alt="4th Year Peace Maker" class="officer-grid-photo lightbox-trigger" data-img="img-officer-20.jpg" onerror="this.src='https://ui-avatars.com/api/?name=LO&background=0ea5e9&color=fff&size=200'">
+                    <div class="officer-grid-identity">
+                        <span class="officer-role-badge">4TH YEAR PEACE MAKER</span>
+                        <h4>Angelyn Tesio</h4>
+                        <p class="officer-grid-dept">4th Year BSIT Student</p>
+                    </div>
+                </div>
+                <div class="officer-grid-body">
+                    <div class="officer-grid-links">
+                        <a href="https://www.facebook.com/angee.tesio?rdid=CqPDNzRfQzlHw3JK&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F18sHScwCjz%2F#" target="_blank" onclick="event.stopPropagation();"><i class="bi bi-facebook"></i> Facebook</a>
+                        <a href="mailto:scitbsit1986@gmail.com" onclick="event.stopPropagation();"><i class="bi bi-envelope-fill"></i> Gmail</a>
+                    </div>
+                    <div class="officer-grid-motto">
+                        <i class="bi bi-quote"></i>
+                        <p>"Behind every successful event is a solid plan and execution."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Officer 21: Documentation Officer -->
+            <div class="officer-grid-card" data-bs-toggle="modal" data-bs-target="#modalOfficer21">
+                <div class="officer-grid-top">
+                    <img src="head-committee.jpg" alt="Head Committee" class="officer-grid-photo lightbox-trigger" data-img="img-officer-21.jpg" onerror="this.src='https://ui-avatars.com/api/?name=DO&background=0ea5e9&color=fff&size=200'">
+                    <div class="officer-grid-identity">
+                        <span class="officer-role-badge">HEAD COMMITTEE</span>
+                        <h4>Mareon Jhay Clyde S. Libre</h4>
+                        <p class="officer-grid-dept">3rd Year BSIT Student</p>
+                    </div>
+                </div>
+                <div class="officer-grid-body">
+                    <div class="officer-grid-links">
+                        <a href="https://www.facebook.com/angee.tesio?rdid=CqPDNzRfQzlHw3JK&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F18sHScwCjz%2F#" target="_blank" onclick="event.stopPropagation();"><i class="bi bi-facebook"></i> Facebook</a>
+                        <a href="mailto:scitbsit1986@gmail.com" onclick="event.stopPropagation();"><i class="bi bi-envelope-fill"></i> Gmail</a>
+                    </div>
+                    <div class="officer-grid-motto">
+                        <i class="bi bi-quote"></i>
+                        <p>"Capturing moments today preserves our legacy for tomorrow."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Officer 22: Community Outreach Chair -->
+            <div class="officer-grid-card" data-bs-toggle="modal" data-bs-target="#modalOfficer22">
+                <div class="officer-grid-top">
+                    <img src="photographer1.jpg" alt="Photographer 1" class="officer-grid-photo lightbox-trigger" data-img="img-officer-22.jpg" onerror="this.src='https://ui-avatars.com/api/?name=CO&background=0ea5e9&color=fff&size=200'">
+                    <div class="officer-grid-identity">
+                        <span class="officer-role-badge">PHOTOGRAHPER 1</span>
+                        <h4>Adrian Diaz</h4>
+                        <p class="officer-grid-dept">3rd Year BSIT Student</p>
+                    </div>
+                </div>
+                <div class="officer-grid-body">
+                    <div class="officer-grid-links">
+                        <a href="https://www.facebook.com/adrian09.diaz?rdid=opLo5WEXjFajDQCl&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1aPZu7yhSb%2F#" target="_blank" onclick="event.stopPropagation();"><i class="bi bi-facebook"></i> Facebook</a>
+                        <a href="mailto:scitbsit1986@gmail.com" onclick="event.stopPropagation();"><i class="bi bi-envelope-fill"></i> Gmail</a>
+                    </div>
+                    <div class="officer-grid-motto">
+                        <i class="bi bi-quote"></i>
+                        <p>"Reaching out to others strengthens our entire community."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Officer 23: Technical Support Head -->
+            <div class="officer-grid-card" data-bs-toggle="modal" data-bs-target="#modalOfficer23">
+                <div class="officer-grid-top">
+                    <img src="photographer2.jpg" alt="Technical Support Head" class="officer-grid-photo lightbox-trigger" data-img="img-officer-23.jpg" onerror="this.src='https://ui-avatars.com/api/?name=TS&background=0ea5e9&color=fff&size=200'">
+                    <div class="officer-grid-identity">
+                        <span class="officer-role-badge">PHOTOGRAPHER 2</span>
+                        <h4>Amer Ordaneza</h4>
+                        <p class="officer-grid-dept">2nd Year BSIT Student</p>
+                    </div>
+                </div>
+                <div class="officer-grid-body">
+                    <div class="officer-grid-links">
+                        <a href="https://www.facebook.com/danza.amer?rdid=d7WkCjnRubgdCciH&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1Ca2zPeXaQ%2F#" target="_blank" onclick="event.stopPropagation();"><i class="bi bi-facebook"></i> Facebook</a>
+                        <a href="mailto:scitbsit1986@gmail.com" onclick="event.stopPropagation();"><i class="bi bi-envelope-fill"></i> Gmail</a>
+                    </div>
+                    <div class="officer-grid-motto">
+                        <i class="bi bi-quote"></i>
+                        <p>"Technology empowers us to turn ideas into reality."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Officer 24: Welfare Officer -->
+            <div class="officer-grid-card" data-bs-toggle="modal" data-bs-target="#modalOfficer24">
+                <div class="officer-grid-top">
+                    <img src="journalist1.jpg" alt="Journalist 1" class="officer-grid-photo lightbox-trigger" data-img="img-officer-24.jpg" onerror="this.src='https://ui-avatars.com/api/?name=WO&background=0ea5e9&color=fff&size=200'">
+                    <div class="officer-grid-identity">
+                        <span class="officer-role-badge">JOURNALIST 1</span>
+                        <h4>Crystal Rhyze Ricaborda</h4>
+                        <p class="officer-grid-dept">3rd Year BSIT Student</p>
+                    </div>
+                </div>
+                <div class="officer-grid-body">
+                    <div class="officer-grid-links">
+                        <a href="https://facebook.com/" target="_blank" onclick="event.stopPropagation();"><i class="bi bi-facebook"></i> Facebook</a>
+                        <a href="mailto:scitbsit1986@gmail.com" onclick="event.stopPropagation();"><i class="bi bi-envelope-fill"></i> Gmail</a>
+                    </div>
+                    <div class="officer-grid-motto">
+                        <i class="bi bi-quote"></i>
+                        <p>"A community thrives when every member is valued and supported."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Officer 25: Sergeant-at-Arms -->
+            <div class="officer-grid-card" data-bs-toggle="modal" data-bs-target="#modalOfficer25">
+                <div class="officer-grid-top">
+                    <img src="journalist2.jpg" alt="JOURNALIST 2" class="officer-grid-photo lightbox-trigger" data-img="img-officer-25.jpg" onerror="this.src='https://ui-avatars.com/api/?name=JO&background=0ea5e9&color=fff&size=200'">
+                    <div class="officer-grid-identity">
+                        <span class="officer-role-badge">JOURNALIST 2</span>
+                        <h4>Marianne M. Lumbab</h4>
+                        <p class="officer-grid-dept">3rd Year BSIT Student</p>
+                    </div>
+                </div>
+                <div class="officer-grid-body">
+                    <div class="officer-grid-links">
+                        <a href="https://facebook.com/" target="_blank" onclick="event.stopPropagation();"><i class="bi bi-facebook"></i> Facebook</a>
+                        <a href="mailto:scitbsit1986@gmail.com" onclick="event.stopPropagation();"><i class="bi bi-envelope-fill"></i> Gmail</a>
+                    </div>
+                    <div class="officer-grid-motto">
+                        <i class="bi bi-quote"></i>
+                        <p>"Order and discipline are the foundations of every great organization."</p>
+                    </div>
+                </div>
+            </div>
+
+        </div><!-- /officer-grid -->
+    </div>
+
+    <!-- ══════════════════════════════════════
+         OFFICER MODALS (same design as about.html)
+    ══════════════════════════════════════ -->
+
+    <!-- Officer 1: President -->
+    <div class="modal fade officer-modal" id="modalOfficer1" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-person-badge-fill me-2"></i>Officer Profile</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="officer-header">
+                        <img src="img-president.jpg" alt="Ravenala L. Regidor" class="lightbox-trigger" data-img="img-president.jpg" data-fallback="president.jpg" onerror="this.src='president.jpg'" style="cursor:zoom-in;">
+                        <h4>Ravenala L. Regidor</h4>
+                        <div class="officer-position">President</div>
+                        <div class="officer-meta">3rd Year BSIT Student | SCIT A.Y. 2025–2026</div>
+                    </div>
+                    <div class="officer-content">
+                        <div class="speech-box">
+                            <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                            <p>"Leadership is not about being in charge. It is about taking care of those in your charge. As President of SCIT, my commitment is to ensure that every IT student has a voice, a platform, and the support they need to succeed. Together, we will continue to build a community where innovation thrives and no student is left behind."</p>
+                            <div class="quote-author">— Ravenala L. Regidor</div>
+                        </div>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Officer 2: Vice President -->
+    <div class="modal fade officer-modal" id="modalOfficer2" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-person-badge-fill me-2"></i>Officer Profile</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="officer-header">
+                        <img src="img-vice-president.jpg" alt="Mary Chielo D. Palamos" class="lightbox-trigger" data-img="img-vice-president.jpg" data-fallback="vice-president.jpg" onerror="this.src='vice-president.jpg'" style="cursor:zoom-in;">
+                        <h4>Mary Chielo D. Palamos</h4>
+                        <div class="officer-position">Vice President</div>
+                        <div class="officer-meta">3rd Year BSIT Student | SCIT A.Y. 2025–2026</div>
+                    </div>
+                    <div class="officer-content">
+                        <div class="speech-box">
+                            <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                            <p>"A great leader inspires others to dream more, learn more, do more, and become more. My role as Vice President is to support our President and ensure that every initiative we undertake translates into real value for our fellow students."</p>
+                            <div class="quote-author">— Mary Chielo D. Palamos</div>
+                        </div>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Officer 3: Secretary -->
+    <div class="modal fade officer-modal" id="modalOfficer3" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-person-badge-fill me-2"></i>Officer Profile</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="officer-header">
+                        <img src="img-secretary.jpg" alt="Keilah T. Capiña" class="lightbox-trigger" data-img="img-secretary.jpg" data-fallback="secretary.jpg" onerror="this.src='secretary.jpg'" style="cursor:zoom-in;">
+                        <h4>Keilah T. Capiña</h4>
+                        <div class="officer-position">Secretary</div>
+                        <div class="officer-meta">3rd Year BSIT Student | SCIT A.Y. 2025–2026</div>
+                    </div>
+                    <div class="officer-content">
+                        <div class="speech-box">
+                            <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                            <p>"As Secretary, I believe that organization is the foundation of every successful endeavor. My role is to ensure that every meeting, every document, and every communication within SCIT is handled with precision and care."</p>
+                            <div class="quote-author">— Keilah T. Capiña</div>
+                        </div>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Officer 4: Internal Treasurer -->
+    <div class="modal fade officer-modal" id="modalOfficer4" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-person-badge-fill me-2"></i>Officer Profile</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="officer-header">
+                        <img src="img-internal-treasurer.jpg" alt="Teodelyn P. Escaño" class="lightbox-trigger" data-img="img-internal-treasurer.jpg" data-fallback="internal-treasurer.jpg" onerror="this.src='internal-treasurer.jpg'" style="cursor:zoom-in;">
+                        <h4>Teodelyn P. Escaño</h4>
+                        <div class="officer-position">Internal Treasurer</div>
+                        <div class="officer-meta">3rd Year BSIT Student | SCIT A.Y. 2025–2026</div>
+                    </div>
+                    <div class="officer-content">
+                        <div class="speech-box">
+                            <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                            <p>"Every peso entrusted to SCIT is a peso invested in our future. As Internal Treasurer, I am committed to transparency, accountability, and wise financial stewardship."</p>
+                            <div class="quote-author">— Teodelyn P. Escaño</div>
+                        </div>
+                    
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Officer 5: External Treasurer -->
+    <div class="modal fade officer-modal" id="modalOfficer5" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-person-badge-fill me-2"></i>Officer Profile</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="officer-header">
+                        <img src="img-external-treasurer.jpg" alt="Sheihenle M. Tampon" class="lightbox-trigger" data-img="img-external-treasurer.jpg" data-fallback="external-treasurer.jpg" onerror="this.src='external-treasurer.jpg'" style="cursor:zoom-in;">
+                        <h4>Sheihenle M. Tampon</h4>
+                        <div class="officer-position">External Treasurer</div>
+                        <div class="officer-meta">3rd Year BSIT Student | SCIT A.Y. 2025–2026</div>
+                    </div>
+                    <div class="officer-content">
+                        <div class="speech-box">
+                            <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                            <p>"Building relationships is just as important as building code. As External Treasurer, I focus on connecting SCIT with external sponsors, partners, and alumni who believe in our mission."</p>
+                            <div class="quote-author">— Sheihenle M. Tampon</div>
+                        </div>
+                        <div class="content-block">
+                            <h6><i class="bi bi-person-fill"></i> About</h6>
+                            <p>Sheihenle is a 3rd-year BSIT student</p>
+                        </div>
+                        <div class="content-block">
+                            <h6><i class="bi bi-award-fill"></i> Achievements</h6>
+                            <p></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Officer 6: Internal Auditor -->
+    <div class="modal fade officer-modal" id="modalOfficer6" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-person-badge-fill me-2"></i>Officer Profile</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="officer-header">
+                        <img src="img-internal-auditor.jpg" alt="Angel Indira S. Guiritan" class="lightbox-trigger" data-img="img-internal-auditor.jpg" data-fallback="internal-auditor.jpg" onerror="this.src='internal-auditor.jpg'" style="cursor:zoom-in;">
+                        <h4>Angel Indira S. Guiritan</h4>
+                        <div class="officer-position">Internal Auditor</div>
+                        <div class="officer-meta">2nd Year BSIT Student | SCIT A.Y. 2025–2026</div>
+                    </div>
+                    <div class="officer-content">
+                        <div class="speech-box">
+                            <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                            <p>"Integrity is doing the right thing, even when no one is watching. As Internal Auditor, I ensure that every transaction, every record, and every process within SCIT meets the highest standards of honesty and accountability."</p>
+                            <div class="quote-author">— Angel Indira S. Guiritan</div>
+                        </div>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Officer 7: External Auditor -->
+    <div class="modal fade officer-modal" id="modalOfficer7" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-person-badge-fill me-2"></i>Officer Profile</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="officer-header">
+                        <img src="img-external-auditor.jpg" alt="Prince Jerald E. Ubas" class="lightbox-trigger" data-img="img-external-auditor.jpg" data-fallback="external-auditor.jpg" onerror="this.src='external-auditor.jpg'" style="cursor:zoom-in;">
+                        <h4>Prince Jerald E. Ubas</h4>
+                        <div class="officer-position">External Auditor</div>
+                        <div class="officer-meta">3rd Year BSIT Student | SCIT A.Y. 2025–2026</div>
+                    </div>
+                    <div class="officer-content">
+                        <div class="speech-box">
+                            <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                            <p>"Accountability is the glue that binds commitment to results. As External Auditor, I work to ensure that SCIT's external partnerships and financial dealings are handled with the utmost integrity."</p>
+                            <div class="quote-author">— Prince Jerald E. Ubas</div>
+                        </div>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Officer 8: PIO -->
+    <div class="modal fade officer-modal" id="modalOfficer8" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-person-badge-fill me-2"></i>Officer Profile</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="officer-header">
+                        <img src="img-p.i.o.jpg" alt="Nor-Ain E. Sampiano" class="lightbox-trigger" data-img="img-p.i.o.jpg" data-fallback="p.i.o.jpg" onerror="this.src='p.i.o.jpg'" style="cursor:zoom-in;">
+                        <h4>Nor-Ain E. Sampiano</h4>
+                        <div class="officer-position">Public Information Officer</div>
+                        <div class="officer-meta">3rd Year BSIT Student | SCIT A.Y. 2025–2026</div>
+                    </div>
+                    <div class="officer-content">
+                        <div class="speech-box">
+                            <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                            <p>"Information is power, but only when it reaches the right people at the right time. As PIO, I am the bridge between SCIT and the student body."</p>
+                            <div class="quote-author">— Nor-Ain E. Sampiano</div>
+                        </div>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Officer 9: Assistant Secretary -->
+    <div class="modal fade officer-modal" id="modalOfficer9" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-person-badge-fill me-2"></i>Officer Profile</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="officer-header">
+                        <img src="1styearA-rep.jpg" alt="1st Year A Representative" class="lightbox-trigger" data-img="img-officer-9.jpg" onerror="this.src='https://ui-avatars.com/api/?name=AS&background=0ea5e9&color=fff&size=200'" style="cursor:zoom-in;">
+                        <h4>Kurt Jefferson Roble</h4>
+                        <div class="officer-position">1st Year A Representative</div>
+                        <div class="officer-meta">1st Year BSIT Student | SCIT A.Y. 2025–2026</div>
+                    </div>
+                    <div class="officer-content">
+                        <div class="speech-box">
+                            <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                            <p>"Every detail matters in building a stronger organization."</p>
+                            <div class="quote-author">— Officer</div>
+                        </div>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Officer 10: Business Manager -->
+    <div class="modal fade officer-modal" id="modalOfficer10" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-person-badge-fill me-2"></i>Officer Profile</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="officer-header">
+                        <img src="1styearA-p.m.jpg" alt="1st Year A Peace Maker" class="lightbox-trigger" data-img="img-officer-10.jpg" onerror="this.src='https://ui-avatars.com/api/?name=PM&background=0ea5e9&color=fff&size=200'" style="cursor:zoom-in;">
+                        <h4>Bryan Kent G. Dela Cerna</h4>
+                        <div class="officer-position">1st Year A Peace Maker</div>
+                        <div class="officer-meta">1st Year BSIT Student | SCIT A.Y. 2025–2026</div>
+                    </div>
+                    <div class="officer-content">
+                        <div class="speech-box">
+                            <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                            <p>"Innovation and enterprise go hand in hand."</p>
+                            <div class="quote-author">— Officer</div>
+                        </div>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Officer 11: 1st Year Representative -->
+    <div class="modal fade officer-modal" id="modalOfficer11" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-person-badge-fill me-2"></i>Officer Profile</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="officer-header">
+                        <img src="1styearB-rep.jpg" alt="1st Year Rep" class="lightbox-trigger" data-img="img-officer-11.jpg" onerror="this.src='https://ui-avatars.com/api/?name=1R&background=0ea5e9&color=fff&size=200'" style="cursor:zoom-in;">
+                        <h4>Rhina Mae P. Ponsica</h4>
+                        <div class="officer-position">1st Year Representative</div>
+                        <div class="officer-meta">1st Year BSIT Student | SCIT A.Y. 2025–2026</div>
+                    </div>
+                    <div class="officer-content">
+                        <div class="speech-box">
+                            <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                            <p>"Every journey begins with a single step."</p>
+                            <div class="quote-author">— Officer</div>
+                        </div>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Officer 12: 2nd Year Representative -->
+    <div class="modal fade officer-modal" id="modalOfficer12" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-person-badge-fill me-2"></i>Officer Profile</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="officer-header">
+                        <img src="1styearB-p.m.jpg" alt="1st Year B Peace Maker" class="lightbox-trigger" data-img="img-officer-12.jpg" onerror="this.src='https://ui-avatars.com/api/?name=2R&background=0ea5e9&color=fff&size=200'" style="cursor:zoom-in;">
+                        <h4>Romeo II H. Gica</h4>
+                        <div class="officer-position">1st Year B Peace Maker</div>
+                        <div class="officer-meta">1st Year Peace Maker | SCIT A.Y. 2025–2026</div>
+                    </div>
+                    <div class="officer-content">
+                        <div class="speech-box">
+                            <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                            <p>"Growth comes from embracing every challenge."</p>
+                            <div class="quote-author">— Officer</div>
+                        </div>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Officer 13: 3rd Year Representative -->
+    <div class="modal fade officer-modal" id="modalOfficer13" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-person-badge-fill me-2"></i>Officer Profile</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="officer-header">
+                        <img src="2ndyearA-rep.jpg" alt="3rd Year Rep" class="lightbox-trigger" data-img="img-officer-13.jpg" onerror="this.src='https://ui-avatars.com/api/?name=3R&background=0ea5e9&color=fff&size=200'" style="cursor:zoom-in;">
+                        <h4>John Elizer V. Juanich</h4>
+                        <div class="officer-position">2nd Year Representative</div>
+                        <div class="officer-meta">2nd Year BSIT Student | SCIT A.Y. 2025–2026</div>
+                    </div>
+                    <div class="officer-content">
+                        <div class="speech-box">
+                            <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                            <p>"Experience is the best teacher, and service is the best practice."</p>
+                            <div class="quote-author">— Officer</div>
+                        </div>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Officer 14: 4th Year Representative -->
+    <div class="modal fade officer-modal" id="modalOfficer14" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-person-badge-fill me-2"></i>Officer Profile</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="officer-header">
+                        <img src="2ndyearA-p.m.jpg" alt="2nd Year A Peace Maker" class="lightbox-trigger" data-img="img-officer-14.jpg" onerror="this.src='https://ui-avatars.com/api/?name=4R&background=0ea5e9&color=fff&size=200'" style="cursor:zoom-in;">
+                        <h4>Hannie Bea  Q. Pepe</h4>
+                        <div class="officer-position">2nd Year Peace Maker</div>
+                        <div class="officer-meta">2nd Year BSIT Student | SCIT A.Y. 2025–2026</div>
+                    </div>
+                    <div class="officer-content">
+                        <div class="speech-box">
+                            <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                            <p>"Leaving a legacy means paving the way for those who come next."</p>
+                            <div class="quote-author">— Officer</div>
+                        </div>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Officer 15: Academic Affairs Chair -->
+    <div class="modal fade officer-modal" id="modalOfficer15" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-person-badge-fill me-2"></i>Officer Profile</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="officer-header">
+                        <img src="2ndyearB-rep.jpg" alt="2nd Year B Representative" class="lightbox-trigger" data-img="img-officer-15.jpg" onerror="this.src='https://ui-avatars.com/api/?name=AA&background=0ea5e9&color=fff&size=200'" style="cursor:zoom-in;">
+                        <h4>Earl Roi B. Legaspi</h4>
+                        <div class="officer-position">2nd Year Representative</div>
+                        <div class="officer-meta">2nd Year BSIT Student | SCIT A.Y. 2025–2026</div>
+                    </div>
+                    <div class="officer-content">
+                        <div class="speech-box">
+                            <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                            <p>"Knowledge shared is knowledge multiplied."</p>
+                            <div class="quote-author">— Officer</div>
+                        </div>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Officer 16: Events Coordinator -->
+    <div class="modal fade officer-modal" id="modalOfficer16" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-person-badge-fill me-2"></i>Officer Profile</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="officer-header">
+                        <img src="2ndyear-p.m.jpg" alt="2nd Year B Peace Maker" class="lightbox-trigger" data-img="img-officer-16.jpg" onerror="this.src='https://ui-avatars.com/api/?name=EC&background=0ea5e9&color=fff&size=200'" style="cursor:zoom-in;">
+                        <h4>Rajz Cedric B. Dela Cruz</h4>
+                        <div class="officer-position">2nd Year B Peace Maker</div>
+                        <div class="officer-meta">2nd Year BSIT Student | SCIT A.Y. 2025–2026</div>
+                    </div>
+                    <div class="officer-content">
+                        <div class="speech-box">
+                            <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                            <p>"Great events don't just happen — they are crafted with passion."</p>
+                            <div class="quote-author">— Officer</div>
+                        </div>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Officer 17: Sports Committee Chair -->
+    <div class="modal fade officer-modal" id="modalOfficer17" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-person-badge-fill me-2"></i>Officer Profile</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="officer-header">
+                        <img src="3rdyear-rep.jpg" alt="3rd Year Representative" class="lightbox-trigger" data-img="img-officer-17.jpg" onerror="this.src='https://ui-avatars.com/api/?name=SC&background=0ea5e9&color=fff&size=200'" style="cursor:zoom-in;">
+                        <h4>AbdulHakim M. Mapandi</h4>
+                        <div class="officer-position">3rd Year Representative</div>
+                        <div class="officer-meta">3rd Year BSIT Student | SCIT A.Y. 2025–2026</div>
+                    </div>
+                    <div class="officer-content">
+                        <div class="speech-box">
+                            <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                            <p>"Teamwork makes the dream work, on and off the field."</p>
+                            <div class="quote-author">— Officer</div>
+                        </div>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Officer 18: Cultural Affairs Chair -->
+    <div class="modal fade officer-modal" id="modalOfficer18" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-person-badge-fill me-2"></i>Officer Profile</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="officer-header">
+                        <img src="3rdyear-p.m.jpg" alt="3rd Year Representative" class="lightbox-trigger" data-img="img-officer-18.jpg" onerror="this.src='https://ui-avatars.com/api/?name=CA&background=0ea5e9&color=fff&size=200'" style="cursor:zoom-in;">
+                        <h4>Benjie O. Dalmacio</h4>
+                        <div class="officer-position">3rd Year Representative</div>
+                        <div class="officer-meta">3rd Year BSIT Student | SCIT A.Y. 2025–2026</div>
+                    </div>
+                    <div class="officer-content">
+                        <div class="speech-box">
+                            <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                            <p>"Diversity is our strength, culture is our identity."</p>
+                            <div class="quote-author">— Officer</div>
+                        </div>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Officer 19: Social Media Manager -->
+    <div class="modal fade officer-modal" id="modalOfficer19" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-person-badge-fill me-2"></i>Officer Profile</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="officer-header">
+                        <img src="4thyear-rep.jpg" alt="Social Media Manager" class="lightbox-trigger" data-img="img-officer-19.jpg" onerror="this.src='https://ui-avatars.com/api/?name=SM&background=0ea5e9&color=fff&size=200'" style="cursor:zoom-in;">
+                        <h4>Julven Jane Librea</h4>
+                        <div class="officer-position">4th Year Representative</div>
+                        <div class="officer-meta">4th Year BSIT Student | SCIT A.Y. 2025–2026</div>
+                    </div>
+                    <div class="officer-content">
+                        <div class="speech-box">
+                            <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                            <p>"Every post is an opportunity to inspire and connect."</p>
+                            <div class="quote-author">— Officer</div>
+                        </div>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Officer 20: Logistics Officer -->
+    <div class="modal fade officer-modal" id="modalOfficer20" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-person-badge-fill me-2"></i>Officer Profile</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="officer-header">
+                        <img src="4thyear-p.m.jpg" alt="4th Year Peace Maker" class="lightbox-trigger" data-img="img-officer-20.jpg" onerror="this.src='https://ui-avatars.com/api/?name=LO&background=0ea5e9&color=fff&size=200'" style="cursor:zoom-in;">
+                        <h4>Angelyn Tesio</h4>
+                        <div class="officer-position">4th Year Peace Maker</div>
+                        <div class="officer-meta">1th Year BSIT Student | SCIT A.Y. 2025–2026</div>
+                    </div>
+                    <div class="officer-content">
+                        <div class="speech-box">
+                            <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                            <p>"Behind every successful event is a solid plan and execution."</p>
+                            <div class="quote-author">— Officer</div>
+                        </div>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Officer 21: Documentation Officer -->
+    <div class="modal fade officer-modal" id="modalOfficer21" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-person-badge-fill me-2"></i>Officer Profile</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="officer-header">
+                        <img src="head-committee.jpg" alt="Head Committee" class="lightbox-trigger" data-img="img-officer-21.jpg" onerror="this.src='https://ui-avatars.com/api/?name=DO&background=0ea5e9&color=fff&size=200'" style="cursor:zoom-in;">
+                        <h4>Mareon Jhay Clyde S. Libre</h4>
+                        <div class="officer-position">Head Committee</div>
+                        <div class="officer-meta">3rd Year BSIT Student | SCIT A.Y. 2025–2026</div>
+                    </div>
+                    <div class="officer-content">
+                        <div class="speech-box">
+                            <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                            <p>"Capturing moments today preserves our legacy for tomorrow."</p>
+                            <div class="quote-author">— Officer</div>
+                        </div>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Officer 22: Community Outreach Chair -->
+    <div class="modal fade officer-modal" id="modalOfficer22" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-person-badge-fill me-2"></i>Officer Profile</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="officer-header">
+                        <img src="photographer1.jpg" alt="Photographer 1" class="lightbox-trigger" data-img="img-officer-22.jpg" onerror="this.src='https://ui-avatars.com/api/?name=CO&background=0ea5e9&color=fff&size=200'" style="cursor:zoom-in;">
+                        <h4>Adrian Diaz</h4>
+                        <div class="officer-position">Photographer 1</div>
+                        <div class="officer-meta">3rd Year BSIT Student | SCIT A.Y. 2025–2026</div>
+                    </div>
+                    <div class="officer-content">
+                        <div class="speech-box">
+                            <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                            <p>"Reaching out to others strengthens our entire community."</p>
+                            <div class="quote-author">— Officer</div>
+                        </div>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Officer 23: Technical Support Head -->
+    <div class="modal fade officer-modal" id="modalOfficer23" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-person-badge-fill me-2"></i>Officer Profile</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="officer-header">
+                        <img src="photographer2.jpg" alt="Photographer 2" class="lightbox-trigger" data-img="img-officer-23.jpg" onerror="this.src='https://ui-avatars.com/api/?name=TS&background=0ea5e9&color=fff&size=200'" style="cursor:zoom-in;">
+                        <h4>Amer Ordaneza</h4>
+                        <div class="officer-position">Photographer 2</div>
+                        <div class="officer-meta">2nd Year BSIT Student | SCIT A.Y. 2025–2026</div>
+                    </div>
+                    <div class="officer-content">
+                        <div class="speech-box">
+                            <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                            <p>"Technology empowers us to turn ideas into reality."</p>
+                            <div class="quote-author">— Officer</div>
+                        </div>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Officer 24: Welfare Officer -->
+    <div class="modal fade officer-modal" id="modalOfficer24" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-person-badge-fill me-2"></i>Officer Profile</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="officer-header">
+                        <img src="journalist1.jpg" alt="Journalist 1" class="lightbox-trigger" data-img="img-officer-24.jpg" onerror="this.src='https://ui-avatars.com/api/?name=JO&background=0ea5e9&color=fff&size=200'" style="cursor:zoom-in;">
+                        <h4>Crystal Rhyze Ricaborda</h4>
+                        <div class="officer-position">Journalist 1</div>
+                        <div class="officer-meta">3rd Year BSIT Student | SCIT A.Y. 2025–2026</div>
+                    </div>
+                    <div class="officer-content">
+                        <div class="speech-box">
+                            <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                            <p>"A community thrives when every member is valued and supported."</p>
+                            <div class="quote-author">— Officer</div>
+                        </div>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Officer 25: Sergeant-at-Arms -->
+    <div class="modal fade officer-modal" id="modalOfficer25" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-person-badge-fill me-2"></i>Officer Profile</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="officer-header">
+                        <img src="journalist2.jpg" alt="Journalist 2" class="lightbox-trigger" data-img="img-officer-25.jpg" onerror="this.src='https://ui-avatars.com/api/?name=JO&background=0ea5e9&color=fff&size=200'" style="cursor:zoom-in;">
+                        <h4>Marianne M. Lumbab</h4>
+                        <div class="officer-position">Journalist 2</div>
+                        <div class="officer-meta">3rd YearBSIT Student | SCIT A.Y. 2025–2026</div>
+                    </div>
+                    <div class="officer-content">
+                        <div class="speech-box">
+                            <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                            <p>"Order and discipline are the foundations of every great organization."</p>
+                            <div class="quote-author">— Officer</div>
+                        </div>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══ LIGHTBOX OVERLAY ══ -->
+    <div id="lightboxOverlay" class="lightbox-overlay" onclick="closeLightbox()">
+        <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+        <img id="lightboxImg" src="" alt="Full Image">
+    </div>
+
+    <!-- ══ FOOTER ══ -->
+    <footer>
+        <div class="container">
+            <p class="mb-1"><strong style="color:#fff;">PCDS SCIT</strong> — Student Council of Information Technology</p>
+            <p class="mb-1"><i class="bi bi-envelope me-1"></i><a href="mailto:scitbsit1986@gmail.com">scitbsit1986@gmail.com</a></p>
+            <p class="mb-0 mt-2" style="opacity:0.6; font-size:0.78rem;">© 2025 Polytechnic College of Davao del Sur Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="data.js"></script>
+    <script>
+    // ── LIGHTBOX ──
+    document.querySelectorAll('.lightbox-trigger').forEach(img => {
+        img.addEventListener('click', function(e) {
+            e.stopPropagation();
+            e.preventDefault();
+            var src = this.src || this.dataset.img;
+            if (!src && this.dataset.fallback) src = this.dataset.fallback;
+            if (src) openLightbox(src);
+        });
+    });
+
+    function openLightbox(src) {
+        var overlay = document.getElementById('lightboxOverlay');
+        var lbImg = document.getElementById('lightboxImg');
+        lbImg.src = src;
+        overlay.classList.add('active');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+        var overlay = document.getElementById('lightboxOverlay');
+        overlay.classList.remove('active');
+        document.body.style.overflow = '';
+        document.getElementById('lightboxImg').src = '';
+    }
+
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') closeLightbox();
+    });
+
+    // ============================================
+    // CONNECT OFFICERS PAGE TO ADMIN
+    // ============================================
+    function syncOfficersFromAdmin() {
+        if (typeof SCITData === 'undefined') {
+            console.log('Waiting for SCITData...');
+            return;
+        }
+        
+        const officers = SCITData.getOfficers();
+        console.log('Syncing officers:', officers.length);
+        
+        // Update President section
+        const president = officers.find(o => o.position === 'President');
+        if (president) {
+            const presidentImg = document.querySelector('.officer-featured-photo');
+            if (presidentImg) presidentImg.src = president.image;
+            
+            const presidentName = document.querySelector('.officer-featured-identity h3');
+            if (presidentName) presidentName.textContent = president.name;
+            
+            const presidentYear = document.querySelector('.officer-featured-dept');
+            if (presidentYear) presidentYear.textContent = president.year || '3rd Year BSIT Student';
+            
+            const presidentMotto = document.querySelector('.officer-featured-motto p');
+            if (presidentMotto && president.speech) presidentMotto.textContent = '"' + president.speech + '"';
+            
+            const fbLink = document.querySelector('.officer-featured-links a:first-child');
+            if (fbLink && president.facebook) fbLink.href = president.facebook;
+            
+            const gmailLink = document.querySelector('.officer-featured-links a:last-child');
+            if (gmailLink && president.email) gmailLink.href = 'mailto:' + president.email;
+        }
+        
+        // Update Executive Officers Grid
+        const executiveOfficers = officers.filter(o => o.position !== 'President');
+        const officerCards = document.querySelectorAll('.officer-grid-card');
+        
+        executiveOfficers.forEach((officer, index) => {
+            if (officerCards[index]) {
+                const card = officerCards[index];
+                
+                const img = card.querySelector('.officer-grid-photo');
+                if (img) img.src = officer.image;
+                
+                const nameEl = card.querySelector('.officer-grid-identity h4');
+                if (nameEl) nameEl.textContent = officer.name;
+                
+                const badge = card.querySelector('.officer-role-badge');
+                if (badge) badge.textContent = officer.position.toUpperCase();
+                
+                const yearEl = card.querySelector('.officer-grid-dept');
+                if (yearEl) yearEl.textContent = officer.year || '';
+                
+                const fbLink = card.querySelector('.officer-grid-links a:first-child');
+                if (fbLink && officer.facebook) fbLink.href = officer.facebook;
+                
+                const gmailLink = card.querySelector('.officer-grid-links a:last-child');
+                if (gmailLink && officer.email) gmailLink.href = 'mailto:' + officer.email;
+                
+                const motto = card.querySelector('.officer-grid-motto p');
+                if (motto && officer.speech) motto.textContent = '"' + officer.speech + '"';
+            }
+        });
+        
+        // Update banner subtitle
+        const pages = SCITData.getPages();
+        const bannerP = document.querySelector('.page-banner p');
+        if (bannerP && pages.officers?.bannerSubtitle) {
+            bannerP.textContent = pages.officers.bannerSubtitle;
+        }
+    }
+    
+    // Run when page loads
+    document.addEventListener('DOMContentLoaded', function() {
+        setTimeout(syncOfficersFromAdmin, 200);
+    });
+    
+    // Listen for admin updates
+    window.addEventListener('scit-data-updated', function() {
+        syncOfficersFromAdmin();
+    });
+    </script>
+</body>
+</html>

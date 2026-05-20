@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCIT - Student Council of Information Technology</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+    <!-- ══ NAVBAR ══ -->
+    <nav class="navbar navbar-expand-lg poly-navbar">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="home.html">
+            <img src="scitlogo.jpg" alt="Logo" width="90" height="90" style="object-fit:contain;">
+            <span>PCDS SCIT - Student Council<br>of Information Technology</span>
+        </a>
+        <button class="navbar-toggler border-light" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainMenu">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item"><a class="nav-link active" href="home.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        News <i class="bi bi-chevron-down"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="news.html">All News</a></li>
+                        <li><a class="dropdown-item" href="news.html?category=announcements">Announcements</a></li>
+                        <li><a class="dropdown-item" href="news.html?category=events">Events</a></li>
+                        <li><a class="dropdown-item" href="news.html?category=achievements">Achievements</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="officers.html">Officers</a></li>
+                <li class="nav-item"><a class="nav-link" href="program.html">Program</a></li>
+                <li class="nav-item"><a class="nav-link" href="publications.html">Publications</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+            <form class="d-flex" role="search" onsubmit="event.preventDefault(); openSearchModal();">
+                <input class="form-control search-input" type="search" placeholder="Search...">
+                <button class="search-btn" type="button" onclick="openSearchModal()"><i class="bi bi-search"></i></button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+    <!-- ══ HERO ══ -->
+    <section class="hero">
+        <div class="container position-relative">
+            <h1>PCDS SCIT – Student Council of<br>Information Technology</h1>
+            <p>Nurturing the Minds for a Better Tomorrow</p>
+            <a href="news.html" class="btn-hero">Explore News</a>
+        </div>
+    </section>
+
+        <!-- ══ BANNER ══ -->
+    <div class="banner-wrap">
+        <img src="scit-banner.jpg" alt="SCIT – Making the World Move">
+    </div>
+
+           <!-- ══ PROMO / ADMISSION BANNER (with Carousel) ══ -->
+    <section class="promo-admission py-4 py-lg-5" style="background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);">
+        <div class="container">
+            <div class="row align-items-center g-4 g-lg-5">
+                <!-- Left: Image Carousel -->
+                <div class="col-lg-7">
+                    <div id="admissionCarousel" class="carousel slide rounded-4 shadow-lg overflow-hidden" 
+                         data-bs-ride="carousel" data-bs-interval="5000">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="zda.jpg" class="d-block w-100" alt="SCIT Students" 
+                                     style="height: 420px; object-fit: contain; background: #f8fafc;" 
+                                     onclick="openLightboxFromPromo(0)">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="z1.jpg" class="d-block w-100" alt="SCIT Students" 
+                                     style="height: 420px; object-fit: contain; background: #f8fafc;" 
+                                     onclick="openLightboxFromPromo(1)">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="z2.jpg" class="d-block w-100" alt="SCIT Students" 
+                                     style="height: 420px; object-fit: contain; background: #f8fafc;" 
+                                     onclick="openLightboxFromPromo(2)">
+                            </div>
+                        </div>
+                        
+                        <button class="carousel-control-prev" type="button" data-bs-target="#admissionCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#admissionCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right: Text Box -->
+                <div class="col-lg-5">
+                    <div class="bg-white p-4 p-lg-5 rounded-4 shadow h-100" style="border: 3px solid var(--poly-blue);">
+                        <h2 class="fw-bold text-dark mb-3" style="font-size: 1.65rem; line-height: 1.3;">
+                            Ready to join SCIT?<br>
+                            <span style="color: var(--poly-blue);">Start your journey in Information Technology</span><br>
+                            <strong>SY 2026-2026</strong>
+                        </h2>
+                        <p class="text-muted mb-4">
+                            Secure your future in Information Technology. Limited slots available.
+                        </p>
+                        <a href="contact.html" 
+                           class="btn btn-lg px-5 py-3 rounded-pill fw-bold w-100 w-lg-auto"
+                           style="background-color: var(--poly-blue); color: white; border: none;">
+                            <i class="bi bi-calendar-check me-2"></i> Join SCIT Now
+                        </a>
+                        <div class="mt-3 text-muted small text-center text-lg-start">
+                            </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ ABOUT STRIP ══ -->
+    <section class="about-strip">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <span class="section-label">Who We Are</span>
+                    <h2 class="section-heading">Welcome to <span>SCIT</span></h2>
+                    <p class="text-muted" style="line-height:1.8;">
+                        The Student Council of Information Technology (SCIT) of Polytechnic College
+                        of Davao del Sur is dedicated to empowering IT students through leadership,
+                        innovation, and community service. We bridge the gap between academic learning
+                        and real-world technology.
+                    </p>
+                    <a href="about.html" class="btn btn-outline-primary rounded-pill px-4 mt-2">
+                        Learn More <i class="bi bi-arrow-right ms-1"></i>
+                    </a>
+                </div>
+                <div class="col-lg-6">
+                    <div class="d-flex flex-column gap-3">
+
+                        <div class="about-accordion-item" onclick="toggleAccordion(this)">
+                            <div class="about-accordion-header">
+                                <div class="accordion-arrow"><i class="bi bi-chevron-right"></i></div>
+                                <h6>Quality Education</h6>
+                            </div>
+                            <div class="about-accordion-body">
+                                <p>
+                                    SCIT is committed to delivering top-tier technical education that meets global standards.
+                                    Our curriculum is continuously updated to align with industry demands, ensuring students
+                                    graduate with relevant, in-demand skills. We partner with leading tech companies to provide
+                                    internships, workshops, and certification programs that give our students a competitive edge
+                                    in the job market.
+                                </p>
+                                <div class="info-tags">
+                                    <span class="info-tag"><i class="bi bi-check-circle me-1"></i>Industry-Aligned Curriculum</span>
+                                    <span class="info-tag"><i class="bi bi-check-circle me-1"></i>Certified Faculty</span>
+                                    <span class="info-tag"><i class="bi bi-check-circle me-1"></i>Modern Labs</span>
+                                    <span class="info-tag"><i class="bi bi-check-circle me-1"></i>Internship Programs</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="about-accordion-item" onclick="toggleAccordion(this)">
+                            <div class="about-accordion-header">
+                                <div class="accordion-arrow"><i class="bi bi-chevron-right"></i></div>
+                                <h6>Student Leadership</h6>
+                            </div>
+                            <div class="about-accordion-body">
+                                <p>
+                                    We cultivate the next generation of leaders by providing platforms for student governance,
+                                    event management, and community outreach. Through SCIT, students learn to organize tech
+                                    events, lead project teams, and represent the student body in institutional decision-making.
+                                    Leadership training seminars and mentorship programs are held regularly to sharpen
+                                    communication, teamwork, and strategic thinking skills.
+                                </p>
+                                <div class="info-tags">
+                                    <span class="info-tag"><i class="bi bi-check-circle me-1"></i>Student Governance</span>
+                                    <span class="info-tag"><i class="bi bi-check-circle me-1"></i>Event Management</span>
+                                    <span class="info-tag"><i class="bi bi-check-circle me-1"></i>Mentorship</span>
+                                    <span class="info-tag"><i class="bi bi-check-circle me-1"></i>Public Speaking</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="about-accordion-item" onclick="toggleAccordion(this)">
+                            <div class="about-accordion-header">
+                                <div class="accordion-arrow"><i class="bi bi-chevron-right"></i></div>
+                                <h6>Tech Innovation</h6>
+                            </div>
+                            <div class="about-accordion-body">
+                                <p>
+                                    Innovation is at the heart of SCIT. We encourage students to build real-world projects,
+                                    participate in hackathons, and develop solutions for local community problems. Our innovation
+                                    hub provides access to cutting-edge tools, IoT devices, and cloud resources. Annual
+                                    competitions and startup incubation programs help transform student ideas into viable
+                                    products and services.
+                                </p>
+                                <div class="info-tags">
+                                    <span class="info-tag"><i class="bi bi-check-circle me-1"></i>IoT Lab</span>
+                                    <span class="info-tag"><i class="bi bi-check-circle me-1"></i>Startup Incubation</span>
+                                    <span class="info-tag"><i class="bi bi-check-circle me-1"></i>Research Projects</span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         YEAR LEVEL MODALS
+    ══════════════════════════════════════ -->
+
+    <!-- 1st Year Modal -->
+    <div class="modal fade year-modal" id="modal1stYear" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-1-circle-fill me-2"></i>1st Year — BSIT Foundation Year</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="section-block">
+                        <h6><i class="bi bi-info-circle-fill"></i> Overview</h6>
+                        <p>The first year of BSIT focuses on building a strong foundation in computer concepts, programming logic, and basic mathematics. Students are introduced to the world of information technology through hands-on laboratory sessions and collaborative projects.</p>
+                    </div>
+                    <div class="section-block">
+                        <h6><i class="bi bi-book-fill"></i> Core Subjects</h6>
+                        <ul>
+                            <li>Introduction to Computing</li>
+                            <li>Computer Programming 1 (Fundamentals)</li>
+                            <li>Computer Programming 2 (Data Structures)</li>
+                            <li>Discrete Mathematics</li>
+                            <li>Web Design & Development</li>
+                            <li>Digital Logic Design</li>
+                            <li>Computer Hardware & Servicing</li>
+                        </ul>
+                    </div>
+                    <div class="section-block">
+                        <h6><i class="bi bi-calendar-event-fill"></i> Activities & Events</h6>
+                        <div class="activity-card">
+                            <i class="bi bi-people-fill"></i>
+                            <div><h6>Freshmen Orientation & Welcome Party</h6><p>An exciting start to the academic journey with team-building games, campus tours, and meet-and-greet sessions with faculty and upperclassmen.</p></div>
+                        </div>
+                        <div class="activity-card">
+                            <i class="bi bi-code-square"></i>
+                            <div><h6>Basic Coding Workshop</h6><p>Intensive hands-on workshop covering Python and C++ fundamentals, guided by senior students and faculty mentors.</p></div>
+                        </div>
+                        <div class="activity-card">
+                            <i class="bi bi-pc-display"></i>
+                            <div><h6>PC Assembly & Troubleshooting Lab</h6><p>Practical sessions where students learn to build, diagnose, and repair computer systems from scratch.</p></div>
+                        </div>
+                        <div class="activity-card">
+                            <i class="bi bi-tree-fill"></i>
+                            <div><h6>Tree Planting & Community Outreach</h6><p>Environmental awareness activity where first-year students participate in tree planting and teach basic computer literacy to local communities.</p></div>
+                        </div>
+                    </div>
+                    <div class="section-block">
+                        <h6><i class="bi bi-images"></i> Gallery</h6>
+                        <div class="img-gallery" data-gallery="1st">
+                            <img src="img-1styear-orient.jpg" alt="1st Year Orientation" onerror="this.src='1styear-orient.jpg'">
+                            <img src="img-community-outreach.jpg" alt="Community Outreach" onerror="this.src='community-outreach.jpg'">
+                            <img src="img-acquaintance-party.jpg" alt="Acquaintance Party" onerror="this.src='acquaintance-party.jpg'">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2nd Year Modal -->
+    <div class="modal fade year-modal" id="modal2ndYear" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-2-circle-fill me-2"></i>2nd Year — BSIT Intermediate Year</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="section-block">
+                        <h6><i class="bi bi-info-circle-fill"></i> Overview</h6>
+                        <p>The second year dives deeper into software development, database systems, and networking. Students begin building real applications and understanding how systems communicate.</p>
+                    </div>
+                    <div class="section-block">
+                        <h6><i class="bi bi-book-fill"></i> Core Subjects</h6>
+                        <ul>
+                            <li>Data Structures & Algorithms</li>
+                            <li>Object-Oriented Programming (Java / C#)</li>
+                            <li>Database Management Systems (MySQL, PostgreSQL)</li>
+                            <li>Networking 1 (CCNA Fundamentals)</li>
+                            <li>Operating Systems</li>
+                            <li>Human-Computer Interaction</li>
+                            <li>Information Management</li>
+                        </ul>
+                    </div>
+                    <div class="section-block">
+                        <h6><i class="bi bi-calendar-event-fill"></i> Activities & Events</h6>
+                        <div class="activity-card">
+                            <i class="bi bi-trophy-fill"></i>
+                            <div><h6>Inter-School Programming Competition</h6><p>Students compete in algorithmic problem-solving challenges against other schools in the Davao region.</p></div>
+                        </div>
+                        <div class="activity-card">
+                            <i class="bi bi-diagram-3-fill"></i>
+                            <div><h6>Database Design Hackathon</h6><p>Teams design and implement database solutions for real-world scenarios such as inventory systems and e-commerce platforms.</p></div>
+                        </div>
+                        <div class="activity-card">
+                            <i class="bi bi-router-fill"></i>
+                            <div><h6>Network Simulation Lab Expo</h6><p>Students showcase their configured virtual networks using Cisco Packet Tracer.</p></div>
+                        </div>
+                        <div class="activity-card">
+                            <i class="bi bi-lightbulb-fill"></i>
+                            <div><h6>Tech Talk Series: Industry Speakers</h6><p>Guest speakers from local tech companies share insights on emerging technologies and career paths.</p></div>
+                        </div>
+                    </div>
+                    <div class="section-block">
+                        <h6><i class="bi bi-images"></i> Gallery</h6>
+                        <div class="img-gallery" data-gallery="2nd">
+                            <img src="wbsit.jpg" alt="" onerror="this.src='https://placehold.co/600x400/0ea5e9/ffffff?text=Programming+Competition'">
+                            <img src="bsit2b.jpg" alt="" onerror="this.src='https://placehold.co/600x400/0369a1/ffffff?text=Network+Lab+Expo'">
+                            <img src="bs" alt="" onerror="this.src='https://placehold.co/600x400/0ea5e9/ffffff?text=Tech+Talk'">
+                            <img src="bsit2a3.jpg" alt="" onerror="this.src='https://placehold.co/600x400/0ea5e9/ffffff?text=Tech+Talk'">
+                           
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3rd Year Modal -->
+    <div class="modal fade year-modal" id="modal3rdYear" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-3-circle-fill me-2"></i>3rd Year — BSIT Advanced Year</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="section-block">
+                        <h6><i class="bi bi-info-circle-fill"></i> Overview</h6>
+                        <p>The third year is where specialization begins. Students choose elective tracks in software engineering, cybersecurity, or network administration.</p>
+                    </div>
+                    <div class="section-block">
+                        <h6><i class="bi bi-book-fill"></i> Core Subjects</h6>
+                        <ul>
+                            <li>Advanced Software Engineering</li>
+                            <li>Information Assurance & Security</li>
+                            <li>Web Development Frameworks (React, Laravel)</li>
+                            <li>Mobile Application Development</li>
+                            <li>Data Analytics & Visualization</li>
+                            <li>Cloud Computing (AWS / Azure Basics)</li>
+                            <li>IT Project Management</li>
+                            <li>Capstone Project 1 (Research & Planning)</li>
+                        </ul>
+                    </div>
+                    <div class="section-block">
+                        <h6><i class="bi bi-calendar-event-fill"></i> Activities & Events</h6>
+                        <div class="activity-card">
+                            <i class="bi bi-shield-lock-fill"></i>
+                            <div><h6>Cybersecurity Capture The Flag (CTF)</h6><p>An intense competition where students exploit vulnerabilities, decrypt codes, and secure systems.</p></div>
+                        </div>
+                        <div class="activity-card">
+                            <i class="bi bi-phone-fill"></i>
+                            <div><h6>Mobile App Development Showcase</h6><p>Students present their original mobile applications built with Flutter or React Native.</p></div>
+                        </div>
+                        <div class="activity-card">
+                            <i class="bi bi-cloud-arrow-up-fill"></i>
+                            <div><h6>Cloud Infrastructure Workshop</h6><p>Hands-on training deploying web applications to AWS and Azure.</p></div>
+                        </div>
+                        <div class="activity-card">
+                            <i class="bi bi-clipboard-data-fill"></i>
+                            <div><h6>Data Analytics Case Study Presentation</h6><p>Teams analyze real datasets using Python and present actionable insights to industry judges.</p></div>
+                        </div>
+                    </div>
+                    <div class="section-block">
+                        <h6><i class="bi bi-images"></i> Gallery</h6>
+                        <div class="img-gallery" data-gallery="3rd">
+                            <img src="bsit32.jpg" alt="Cybersecurity CTF" onerror="this.src='https://placehold.co/600x400/0ea5e9/ffffff?text=Cybersecurity+CTF'">
+                            <img src="bsit33.jpg" alt="Mobile App Showcase" onerror="this.src='https://placehold.co/600x400/0284c7/ffffff?text=Mobile+App+Showcase'">
+                            <img src="bsit31.jpg" alt="Cloud Workshop" onerror="this.src='https://placehold.co/600x400/0369a1/ffffff?text=Cloud+Workshop'">
+                            <img src="bsit3.jpg" alt="Industry Visit" onerror="this.src='https://placehold.co/600x400/0284c7/ffffff?text=Industry+Visit'">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4th Year Modal -->
+    <div class="modal fade year-modal" id="modal4thYear" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-4-circle-fill me-2"></i>4th Year — BSIT Capstone & Internship Year</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="section-block">
+                        <h6><i class="bi bi-info-circle-fill"></i> Overview</h6>
+                        <p>The final year is the culmination of the BSIT journey. Students complete their capstone projects, undergo industry immersion through internships (OJT), and prepare for professional certification exams.</p>
+                    </div>
+                    <div class="section-block">
+                        <h6><i class="bi bi-book-fill"></i> Core Subjects</h6>
+                        <ul>
+                            <li>Capstone Project 2 (Implementation & Defense)</li>
+                            <li>IT Practicum / On-the-Job Training (486 Hours)</li>
+                            <li>Emerging Technologies (AI, Blockchain, IoT)</li>
+                            <li>Professional Ethics & IT Laws</li>
+                            <li>Systems Integration & Architecture</li>
+                            <li>IT Governance & Risk Management</li>
+                            <li>Portfolio Development & Career Preparation</li>
+                        </ul>
+                    </div>
+                    <div class="section-block">
+                        <h6><i class="bi bi-calendar-event-fill"></i> Activities & Events</h6>
+                        <div class="activity-card">
+                            <i class="bi bi-journal-code"></i>
+                            <div><h6>Capstone Project Expo & Defense</h6><p>The grand showcase where fourth-year students present and defend their fully functional systems to a panel of faculty and industry experts.</p></div>
+                        </div>
+                        <div class="activity-card">
+                            <i class="bi bi-briefcase-fill"></i>
+                            <div><h6>Industry Immersion & OJT</h6><p>Students are deployed to partner companies for 486 hours of supervised training, gaining firsthand experience in real IT workplaces.</p></div>
+                        </div>
+                        <div class="activity-card">
+                            <i class="bi bi-patch-check-fill"></i>
+                            <div><h6>Certification Bootcamp</h6><p>Intensive review sessions for industry certifications such as Cisco CCNA, CompTIA Security+, and Oracle Database credentials.</p></div>
+                        </div>
+                        <div class="activity-card">
+                            <i class="bi bi-mortarboard-fill"></i>
+                            <div><h6>Graduation & Recognition Ceremony</h6><p>The culminating celebration honoring academic achievements, leadership awards, and the transition from students to IT professionals.</p></div>
+                        </div>
+                    </div>
+                    <div class="section-block">
+                        <h6><i class="bi bi-images"></i> Gallery</h6>
+                        <div class="img-gallery" data-gallery="4th">
+                            <img src="img-4th-1.jpg" alt="Capstone Expo" onerror="this.src='https://placehold.co/600x400/0ea5e9/ffffff?text=Capstone+Expo'">
+                            <img src="img-4th-2.jpg" alt="OJT Experience" onerror="this.src='https://placehold.co/600x400/0284c7/ffffff?text=OJT+Experience'">
+                            <img src="img-4th-3.jpg" alt="Certification Bootcamp" onerror="this.src='https://placehold.co/600x400/0369a1/ffffff?text=Certification+Bootcamp'">
+                            <img src="img-4th-4.jpg" alt="Graduation" onerror="this.src='https://placehold.co/600x400/0ea5e9/ffffff?text=Graduation'">
+                            <img src="img-4th-5.jpg" alt="Project Defense" onerror="this.src='https://placehold.co/600x400/0284c7/ffffff?text=Project+Defense'">
+                            <img src="img-4th-6.jpg" alt="Career Fair" onerror="this.src='https://placehold.co/600x400/0369a1/ffffff?text=Career+Fair'">
+                            <img src="img-4th-7.jpg" alt="Alumni Night" onerror="this.src='https://placehold.co/600x400/0ea5e9/ffffff?text=Alumni+Night'">
+                            <img src="img-4th-8.jpg" alt="Awarding" onerror="this.src='https://placehold.co/600x400/0284c7/ffffff?text=Awarding'">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══ LIGHTBOX OVERLAY ══ -->
+    <div class="lightbox-overlay" id="lightbox">
+        <div class="lightbox-counter" id="lightboxCounter">1 / 8</div>
+        <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close"><i class="bi bi-x-lg"></i></button>
+        <button class="lightbox-prev" onclick="changeLightbox(-1)" aria-label="Previous"><i class="bi bi-chevron-left"></i></button>
+        <button class="lightbox-next" onclick="changeLightbox(1)" aria-label="Next"><i class="bi bi-chevron-right"></i></button>
+        <div class="lightbox-img-wrap">
+            <img id="lightboxImg" src="" alt="">
+        </div>
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+
+    <!-- ══ FOOTER ══ -->
+    <footer>
+        <div class="container">
+            <p class="mb-1"><strong style="color:#fff;">PCDS SCIT</strong> — Student Council of Information Technology</p>
+            <p class="mb-1"><i class="bi bi-envelope me-1"></i><a href="mailto:scitbsit1986@gmail.com">scitbsit1986@gmail.com</a></p>
+            <p class="mb-0 mt-2" style="opacity:0.6; font-size:0.78rem;">© 2025 Polytechnic College of Davao del Sur Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        /* ── Accordion ── */
+        function toggleAccordion(item) {
+            const allItems = document.querySelectorAll('.about-accordion-item');
+            allItems.forEach(el => { if (el !== item) el.classList.remove('active'); });
+            item.classList.toggle('active');
+        }
+
+        /* ── Lightbox Logic ── */
+        let currentGalleryImages = [];
+        let currentLightboxIndex = 0;
+
+        function openLightbox(galleryName, index) {
+            const gallery = document.querySelector(`.img-gallery[data-gallery="${galleryName}"]`);
+            if (!gallery) return;
+
+            currentGalleryImages = Array.from(gallery.querySelectorAll('img'));
+            currentLightboxIndex = index;
+
+            updateLightbox();
+            document.getElementById('lightbox').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function updateLightbox() {
+            const img = currentGalleryImages[currentLightboxIndex];
+            const lightboxImg = document.getElementById('lightboxImg');
+            const counter = document.getElementById('lightboxCounter');
+            const caption = document.getElementById('lightboxCaption');
+
+            lightboxImg.src = img.src;
+            lightboxImg.alt = img.alt;
+            counter.textContent = `${currentLightboxIndex + 1} / ${currentGalleryImages.length}`;
+            caption.textContent = img.alt || '';
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.remove('active');
+            document.body.style.overflow = '';
+            currentGalleryImages = [];
+            currentLightboxIndex = 0;
+        }
+
+        function changeLightbox(direction) {
+            if (currentGalleryImages.length === 0) return;
+            currentLightboxIndex = (currentLightboxIndex + direction + currentGalleryImages.length) % currentGalleryImages.length;
+            updateLightbox();
+        }
+
+        /* Attach click handlers to all gallery images */
+        document.querySelectorAll('.img-gallery').forEach(gallery => {
+            const galleryName = gallery.dataset.gallery;
+            gallery.querySelectorAll('img').forEach((img, index) => {
+                img.addEventListener('click', () => openLightbox(galleryName, index));
+            });
+        });
+
+        /* Keyboard navigation */
+        document.addEventListener('keydown', (e) => {
+            const lightbox = document.getElementById('lightbox');
+            if (!lightbox.classList.contains('active')) return;
+
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowLeft') changeLightbox(-1);
+            if (e.key === 'ArrowRight') changeLightbox(1);
+        });
+
+        /* Close on backdrop click */
+        document.getElementById('lightbox').addEventListener('click', (e) => {
+            if (e.target.id === 'lightbox') closeLightbox();
+        });
+        /* Promo Carousel Lightbox Support */
+function openLightboxFromPromo(index) {
+    const images = [
+        { src: "zda.jpg", alt: "SCIT Students - Group Photo" },
+        { src: "z1.jpg", alt: "SCIT Students 2" },
+        { src: "z2.jpg", alt: "SCIT Students 3" }
+    ];
+    
+    currentGalleryImages = images.map(img => ({
+        src: img.src,
+        alt: img.alt
+    }));
+    currentLightboxIndex = index;
+    updateLightbox();
+    document.getElementById('lightbox').classList.add('active');
+    document.body.style.overflow = 'hidden';
+}
+    </script>
+
+    <!-- ══ UNIVERSAL SEARCH MODAL ══ -->
+    <div class="search-modal-overlay" id="searchModal">
+        <div class="search-modal-box">
+            <div class="search-modal-header">
+                <i class="bi bi-search"></i>
+                <input type="text" id="universalSearchInput" placeholder="Search news, officers, programs..." autocomplete="off">
+                <button class="search-modal-close" onclick="closeSearchModal()" aria-label="Close"><i class="bi bi-x-lg"></i></button>
+            </div>
+            <div class="search-result-count" id="searchResultCount">Type to search across all pages...</div>
+            <div class="search-results-list" id="searchResults">
+                <div class="search-empty-state">
+                    <i class="bi bi-search"></i>
+                    <p>Search for news, officers, programs, events, and more...</p>
+                    <div class="search-suggestions">
+                        <span class="search-chip" onclick="setSearchQuery('Tech Summit')">Tech Summit</span>
+                        <span class="search-chip" onclick="setSearchQuery('President')">President</span>
+                        <span class="search-chip" onclick="setSearchQuery('Hackathon')">Hackathon</span>
+                        <span class="search-chip" onclick="setSearchQuery('1st Year')">1st Year</span>
+                        <span class="search-chip" onclick="setSearchQuery('Mission')">Mission</span>
+                        <span class="search-chip" onclick="setSearchQuery('Capstone')">Capstone</span>
+                        <span class="search-chip" onclick="setSearchQuery('Google')">Google</span>
+                        <span class="search-chip" onclick="setSearchQuery('Cybersecurity')">Cybersecurity</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="search.js"></script>
+    <script src="contact.js"></script>
+</body>
+</html>

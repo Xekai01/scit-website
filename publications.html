@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publications - SCIT Student Council of Information Technology</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="publications.css">
+</head>
+<body>
+
+    <!-- ══ NAVBAR ══ -->
+    <nav class="navbar navbar-expand-lg poly-navbar">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="home.html">
+                <img src="scitlogo.jpg" alt="Logo" width="90" height="90" style="object-fit:contain;">
+                <span>PCDS SCIT - Student Council<br>of Information Technology</span>
+            </a>
+            <button class="navbar-toggler border-light" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainMenu">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            News <i class="bi bi-chevron-down"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="news.html">All News</a></li>
+                            <li><a class="dropdown-item" href="news.html?category=announcements">Announcements</a></li>
+                            <li><a class="dropdown-item" href="news.html?category=events">Events</a></li>
+                            <li><a class="dropdown-item" href="news.html?category=achievements">Achievements</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="officers.html">Officers</a></li>
+                    <li class="nav-item"><a class="nav-link" href="program.html">Program</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="publications.html">Publications</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <form class="d-flex" role="search" onsubmit="event.preventDefault(); openSearchModal();">
+                    <input class="form-control search-input" type="search" placeholder="Search...">
+                    <button class="search-btn" type="button" onclick="openSearchModal()"><i class="bi bi-search"></i></button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ══ PAGE BANNER ══ -->
+    <div class="page-banner">
+        <div class="container">
+            <h1>Publications</h1>
+            <p>Student-written articles, newsletters, tech blogs, and research papers from the SCIT community</p>
+        </div>
+    </div>
+
+    <!-- ══ MAIN CONTENT ══ -->
+    <div class="container mt-5 mb-5">
+
+        <!-- ══ NEWSLETTER SECTION ══ -->
+        <section class="mb-5">
+            <div class="newsletter-hero" id="newsletterSection">
+                <!-- Content loaded dynamically -->
+            </div>
+        </section>
+
+        <!-- ══ ARTICLES & BLOGS ══ -->
+        <section class="mb-5">
+            <div class="d-flex align-items-center gap-3 mb-4">
+                <div>
+                    <h2 class="section-title mb-0">Student <span>Articles</span></h2>
+                    <p class="section-subtitle mb-0" style="margin:0 auto 0 0;">Tech blogs, tutorials, and opinion pieces written by BSIT students</p>
+                </div>
+            </div>
+
+            <div class="row g-4" id="articlesContainer">
+                <!-- Articles loaded dynamically -->
+            </div>
+        </section>
+
+        <!-- ══ WRITE FOR US CTA ══ -->
+        <div class="write-cta" id="writeCtaSection">
+            <!-- Content loaded dynamically -->
+        </div>
+    </div>
+
+    <!-- ══ ARTICLE MODAL ══ -->
+    <div class="modal fade article-modal" id="articleModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-journal-richtext me-2"></i>Article</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body" id="articleModalBody">
+                    <!-- Filled dynamically -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══ LIGHTBOX FOR IMAGES ══ -->
+    <div id="pubLightbox" class="pub-lightbox-overlay">
+        <button class="pub-lightbox-close">&times;</button>
+        <img class="pub-lightbox-img" src="" alt="Full size">
+        <div class="pub-lightbox-caption"></div>
+    </div>
+
+    <!-- ══ UNIVERSAL SEARCH MODAL ══ -->
+    <div class="search-modal-overlay" id="searchModal">
+        <div class="search-modal-box">
+            <div class="search-modal-header">
+                <i class="bi bi-search"></i>
+                <input type="text" id="universalSearchInput" placeholder="Search news, officers, programs..." autocomplete="off">
+                <button class="search-modal-close" onclick="closeSearchModal()" aria-label="Close"><i class="bi bi-x-lg"></i></button>
+            </div>
+            <div class="search-result-count" id="searchResultCount">Type to search across all pages...</div>
+            <div class="search-results-list" id="searchResults">
+                <div class="search-empty-state">
+                    <i class="bi bi-search"></i>
+                    <p>Search for news, officers, programs, events, and more...</p>
+                    <div class="search-suggestions">
+                        <span class="search-chip" onclick="setSearchQuery('Tech Summit')">Tech Summit</span>
+                        <span class="search-chip" onclick="setSearchQuery('President')">President</span>
+                        <span class="search-chip" onclick="setSearchQuery('Hackathon')">Hackathon</span>
+                        <span class="search-chip" onclick="setSearchQuery('1st Year')">1st Year</span>
+                        <span class="search-chip" onclick="setSearchQuery('Mission')">Mission</span>
+                        <span class="search-chip" onclick="setSearchQuery('Capstone')">Capstone</span>
+                        <span class="search-chip" onclick="setSearchQuery('Google')">Google</span>
+                        <span class="search-chip" onclick="setSearchQuery('Cybersecurity')">Cybersecurity</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ══ FOOTER ══ -->
+    <footer>
+        <div class="container">
+            <p class="mb-1"><strong style="color:#fff;">PCDS SCIT</strong> — Student Council of Information Technology</p>
+            <p class="mb-1"><i class="bi bi-envelope me-1"></i><a href="mailto:scitbsit1986@gmail.com">scitbsit1986@gmail.com</a></p>
+            <p class="mb-0 mt-2" style="opacity:0.6; font-size:0.78rem;">© 2025 Polytechnic College of Davao del Sur Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="data.js"></script>
+    <script src="search.js"></script>
+    <script src="contact.js"></script>
+    <script>
+        // Load publications dynamically from SCITData
+        function loadPublications() {
+            const pages = SCITData.getPages();
+            const publications = SCITData.getPublications();
+            
+            // Load newsletter section
+            if (pages.publications) {
+                const newsletterHtml = `
+                    <div class="row align-items-center g-4">
+                        <div class="col-lg-7">
+                            <span class="newsletter-badge"><i class="bi bi-newspaper me-2"></i>Monthly Newsletter</span>
+                            <h2>${escapeHtml(pages.publications.newsletterTitle || 'SCIT Chronicle')}</h2>
+                            <p>${escapeHtml(pages.publications.newsletterDesc || 'Showcasing the best of BSIT - from student projects and prototype exhibits to tech events and achievements.')}</p>
+                            <div class="newsletter-meta">
+                                <span><i class="bi bi-calendar3"></i> Latest Issue: ${escapeHtml(pages.publications.newsletterLatestIssue || 'Jun 2025')}</span>
+                                <span><i class="bi bi-people"></i> Editorial Team: 5 Members</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="latest-issue-card">
+                                <div class="issue-cover">
+                                    <img src="z.jpg" alt="Latest Issue" class="clickable-img" onerror="this.src='https://placehold.co/400x500/0ea5e9/ffffff?text=SCIT+Chronicle'">
+                                    <span class="issue-label">Latest Issue</span>
+                                </div>
+                                <h5>${escapeHtml(pages.publications.newsletterLatestIssue || 'June 2025')} Edition</h5>
+                                <p>One of the highlights was the Prototype Exhibit, where 2nd year students displayed their capstone projects such as the Automatic Fire-Fighting Robot.</p>
+                                <button type="button" class="btn btn-read" onclick="openNewsletterModal()">
+                                    <i class="bi bi-book-fill me-2"></i>Read Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                document.getElementById('newsletterSection').innerHTML = newsletterHtml;
+                
+                // Write CTA section
+                const writeCtaHtml = `
+                    <div class="row align-items-center">
+                        <div class="col-lg-8">
+                            <h3><i class="bi bi-pen-fill me-2"></i>Want to write for SCIT?</h3>
+                            <p>${escapeHtml(pages.publications.writeCtaText || 'Share your knowledge, experiences, or tech insights with the SCIT community. We welcome articles, tutorials, and opinion pieces from all BSIT students.')}</p>
+                        </div>
+                        <div class="col-lg-4 text-lg-end">
+                            <a href="contact.html" class="btn btn-write">
+                                <i class="bi bi-send-fill me-2"></i>Submit Article
+                            </a>
+                        </div>
+                    </div>
+                `;
+                document.getElementById('writeCtaSection').innerHTML = writeCtaHtml;
+            }
+            
+            // Load articles
+            if (publications.length > 0) {
+                const articlesHtml = publications.map(article => `
+                    <div class="col-md-6">
+                        <div class="article-card">
+                            <div class="article-header">
+                                <img src="${article.image}" alt="${article.title}" class="clickable-img" onerror="this.src='https://placehold.co/200x200/0ea5e9/ffffff?text=Article'">
+                                <div class="article-info">
+                                    <span class="article-category">${escapeHtml(article.category)}</span>
+                                    <h5>${escapeHtml(article.title)}</h5>
+                                    <div class="article-author">
+                                        <i class="bi bi-person-circle"></i>
+                                        <span>By ${escapeHtml(article.author)}</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="article-excerpt">${escapeHtml(article.excerpt)}</p>
+                            <div class="article-footer">
+                                <span><i class="bi bi-calendar3"></i> ${formatDate(article.date)}</span>
+                                <a href="#" class="read-article" onclick="openArticleModal(${article.id}); return false;">Read Article <i class="bi bi-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                `).join('');
+                document.getElementById('articlesContainer').innerHTML = articlesHtml;
+            } else {
+                document.getElementById('articlesContainer').innerHTML = '<div class="col-12 text-center py-5"><p>No articles found.</p></div>';
+            }
+            
+            // Make images clickable
+            makeImagesClickable();
+        }
+        
+        function openArticleModal(articleId) {
+            const publications = SCITData.getPublications();
+            const article = publications.find(p => p.id === articleId);
+            if (!article) return;
+            
+            const modalBody = document.getElementById('articleModalBody');
+            modalBody.innerHTML = `
+                <div class="article-modal-header-section">
+                    <img src="${article.image}" alt="${article.title}" class="article-clickable-img clickable-img" onerror="this.src='https://placehold.co/400x400/0ea5e9/ffffff?text=Article'">
+                    <h4>${escapeHtml(article.title)}</h4>
+                    <div class="article-modal-badge">${escapeHtml(article.category)}</div>
+                    <div class="article-modal-meta"><i class="bi bi-person-circle me-1"></i> By ${escapeHtml(article.author)} &nbsp;|&nbsp; <i class="bi bi-calendar3 me-1"></i> ${formatDate(article.date)}</div>
+                </div>
+                <div class="article-modal-content">
+                    <div class="article-speech-box">
+                        <div class="article-quote-icon"><i class="bi bi-quote"></i></div>
+                        <p>"${escapeHtml(article.excerpt)}"</p>
+                    </div>
+                    <div class="article-content-block">
+                        <p>${escapeHtml(article.content)}</p>
+                    </div>
+                </div>
+            `;
+            
+            const modal = new bootstrap.Modal(document.getElementById('articleModal'));
+            modal.show();
+            setTimeout(makeImagesClickable, 100);
+        }
+        
+        function openNewsletterModal() {
+            const pages = SCITData.getPages();
+            const modalBody = document.getElementById('articleModalBody');
+            modalBody.innerHTML = `
+                <div class="article-modal-header-section">
+                    <img src="z.jpg" alt="Newsletter" class="article-clickable-img clickable-img" onerror="this.src='https://placehold.co/600x400/0ea5e9/ffffff?text=SCIT+Chronicle'">
+                    <h4>SCIT Chronicle - ${escapeHtml(pages.publications?.newsletterLatestIssue || 'June 2025')} Edition</h4>
+                    <div class="article-modal-badge">Monthly Newsletter</div>
+                    <div class="article-modal-meta"><i class="bi bi-calendar3 me-1"></i> ${escapeHtml(pages.publications?.newsletterLatestIssue || 'June 2025')}</div>
+                </div>
+                <div class="article-modal-content">
+                    <div class="article-speech-box">
+                        <div class="article-quote-icon"><i class="bi bi-quote"></i></div>
+                        <p>"One of the highlights was the Prototype Exhibit, where 2nd year students displayed their capstone projects such as the Automatic Fire-Fighting Robot."</p>
+                    </div>
+                    <div class="article-content-block">
+                        <h6>Featured: Prototype Exhibit 2025</h6>
+                        <p>The Prototype Exhibit held last May 2025 was a resounding success, showcasing the ingenuity and technical skills of BSIT students across all year levels. Second-year students stole the show with their Automatic Fire-Fighting Robot.</p>
+                    </div>
+                    <div class="article-content-block">
+                        <h6>From the Editor's Desk</h6>
+                        <p>As we wrap up another productive academic year, we want to thank all our contributors, writers, and the editorial team for their dedication to making the SCIT Chronicle a platform for student voices.</p>
+                    </div>
+                </div>
+            `;
+            
+            const modal = new bootstrap.Modal(document.getElementById('articleModal'));
+            modal.show();
+            setTimeout(makeImagesClickable, 100);
+        }
+        
+        // Lightbox for images
+        function makeImagesClickable() {
+            const images = document.querySelectorAll('.clickable-img, .article-clickable-img, .issue-cover img, .article-card img');
+            images.forEach(img => {
+                if (!img.hasAttribute('data-lightbox-attached')) {
+                    img.setAttribute('data-lightbox-attached', 'true');
+                    img.style.cursor = 'pointer';
+                    img.addEventListener('click', function(e) {
+                        e.stopPropagation();
+                        const lightbox = document.getElementById('pubLightbox');
+                        const lightboxImg = lightbox.querySelector('.pub-lightbox-img');
+                        const caption = lightbox.querySelector('.pub-lightbox-caption');
+                        lightboxImg.src = this.src;
+                        caption.textContent = this.alt || '';
+                        lightbox.classList.add('active');
+                    });
+                }
+            });
+        }
+        
+        function formatDate(dateStr) {
+            if (!dateStr) return '';
+            const d = new Date(dateStr);
+            return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+        }
+        
+        function escapeHtml(text) {
+            if (!text) return '';
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+        
+        // Lightbox close
+        document.getElementById('pubLightbox')?.addEventListener('click', function(e) {
+            if (e.target === this || e.target.classList.contains('pub-lightbox-close')) {
+                this.classList.remove('active');
+            }
+        });
+        
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                const lightbox = document.getElementById('pubLightbox');
+                if (lightbox) lightbox.classList.remove('active');
+            }
+        });
+        
+        // Search functions
+        function openSearchModal() {
+            document.getElementById('searchModal').style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closeSearchModal() {
+            document.getElementById('searchModal').style.display = 'none';
+            document.body.style.overflow = '';
+        }
+        
+        function setSearchQuery(q) {
+            const input = document.getElementById('universalSearchInput');
+            if (input) {
+                input.value = q;
+                if (typeof renderSearchResults === 'function') renderSearchResults(q);
+            }
+        }
+        
+        document.getElementById('searchModal')?.addEventListener('click', function(e) {
+            if (e.target === this) closeSearchModal();
+        });
+        
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            loadPublications();
+        });
+        
+        // Listen for updates
+        window.addEventListener('scit-data-updated', function() {
+            loadPublications();
+        });
+    </script>
+    <script>
+// Make all images clickable for lightbox
+(function() {
+    // Create lightbox if not exists
+    if (!document.querySelector('.pub-lightbox-overlay')) {
+        const lightboxHTML = `
+            <div class="pub-lightbox-overlay">
+                <button class="pub-lightbox-close">&times;</button>
+                <img class="pub-lightbox-img" src="">
+                <div class="pub-lightbox-caption"></div>
+            </div>
+        `;
+        document.body.insertAdjacentHTML('beforeend', lightboxHTML);
+        
+        const overlay = document.querySelector('.pub-lightbox-overlay');
+        const closeBtn = document.querySelector('.pub-lightbox-close');
+        
+        overlay.addEventListener('click', function(e) {
+            if (e.target === overlay || e.target === closeBtn) {
+                overlay.classList.remove('active');
+            }
+        });
+        
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && overlay.classList.contains('active')) {
+                overlay.classList.remove('active');
+            }
+        });
+    }
+    
+    function makeImagesClickable() {
+        const images = document.querySelectorAll('.article-card img, .latest-issue-card img, .issue-cover img, .news-clickable-img');
+        images.forEach(img => {
+            if (!img.hasAttribute('data-clickable')) {
+                img.setAttribute('data-clickable', 'true');
+                img.classList.add('clickable-img');
+                img.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    const overlay = document.querySelector('.pub-lightbox-overlay');
+                    const lightboxImg = document.querySelector('.pub-lightbox-img');
+                    const caption = document.querySelector('.pub-lightbox-caption');
+                    lightboxImg.src = this.src;
+                    caption.textContent = this.alt || '';
+                    overlay.classList.add('active');
+                });
+            }
+        });
+    }
+    
+    makeImagesClickable();
+    
+    // Re-run when modals open
+    document.querySelectorAll('.modal').forEach(modal => {
+        modal.addEventListener('shown.bs.modal', function() {
+            setTimeout(makeImagesClickable, 100);
+        });
+    });
+})();
+</script>
+</body>
+</html>

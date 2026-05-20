@@ -1,0 +1,754 @@
+:root {
+    --poly-blue:      #0ea5e9;
+    --poly-blue-dark: #0369a1;
+    --poly-blue-deep: #075985;
+    --poly-blue-light:#e0f2fe;
+}
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: #f8fafc;
+}
+
+/* ── NAVBAR ── */
+.poly-navbar {
+    background-color: #ffffff;
+    border-bottom: 4px solid var(--poly-blue);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.poly-navbar .navbar-brand {
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: var(--poly-blue-deep) !important;
+    line-height: 1.3;
+}
+
+.poly-navbar .nav-link {
+    color: var(--poly-blue-dark) !important;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.5rem 0.85rem;
+    position: relative;
+    transition: color 0.2s;
+}
+
+.poly-navbar .nav-link:hover,
+.poly-navbar .nav-link.active {
+    color: var(--poly-blue) !important;
+}
+
+.poly-navbar .nav-link.active::before {
+    content: '' !important;
+    display: block !important;
+    height: 2px !important;
+    background: var(--poly-blue) !important;
+    position: absolute !important;
+    bottom: 0 !important;
+    left: 0.7rem !important;
+    right: 0.7rem !important;
+}
+
+.poly-navbar .search-input {
+    border-radius: 4px 0 0 4px;
+    border: 1px solid #cce7f7;
+    font-size: 0.85rem;
+    width: 160px;
+}
+
+.poly-navbar .search-btn {
+    background-color: var(--poly-blue);
+    border: none;
+    color: #fff;
+    border-radius: 0 4px 4px 0;
+    padding: 0.375rem 0.65rem;
+}
+
+.poly-navbar .search-btn:hover { background-color: var(--poly-blue-deep); }
+
+.poly-navbar .navbar-toggler { border-color: var(--poly-blue); }
+
+.poly-navbar .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%230ea5e9' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* ── PAGE BANNER ── */
+.page-banner {
+    background: linear-gradient(135deg, var(--poly-blue) 0%, var(--poly-blue-deep) 100%);
+    color: #fff;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.page-banner h1 { font-weight: 800; font-size: 2.4rem; }
+.page-banner p { opacity: 0.88; margin-bottom: 0; font-size: 1.05rem; }
+
+/* ── SECTION STYLES ── */
+.section-title {
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #0f172a;
+}
+
+.section-title span { color: var(--poly-blue); }
+
+/* ════════════════════════════════════════════
+   FEATURED CARD (President - like JP Connect Moderator)
+   ════════════════════════════════════════════ */
+.officer-featured-card {
+    background: linear-gradient(135deg, var(--poly-blue) 0%, var(--poly-blue-dark) 100%);
+    border: none;
+    border-radius: 16px;
+    padding: 0;
+    display: flex;
+    align-items: stretch;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(14,165,233,0.25);
+    position: relative;
+}
+
+.officer-featured-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 36px rgba(14,165,233,0.35);
+}
+
+/* Left side: photo + identity */
+.officer-featured-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 28px 32px;
+    width: 50%;
+    border-right: 1px solid rgba(255,255,255,0.15);
+}
+
+.officer-featured-photo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid rgba(255,255,255,0.9);
+    flex-shrink: 0;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    cursor: zoom-in;
+    transition: transform 0.3s;
+}
+
+.officer-featured-photo:hover {
+    transform: scale(1.05);
+}
+
+.officer-featured-identity {
+    flex: 1;
+    min-width: 0;
+}
+
+.officer-featured-identity h3 {
+    font-weight: 800;
+    color: #fff;
+    font-size: 1.5rem;
+    margin-bottom: 4px;
+    line-height: 1.3;
+}
+
+.officer-featured-dept {
+    color: rgba(255,255,255,0.85);
+    font-weight: 600;
+    font-size: 0.92rem;
+    margin-bottom: 2px;
+}
+
+.officer-featured-term {
+    color: rgba(255,255,255,0.6);
+    font-size: 0.82rem;
+    margin: 0;
+}
+
+/* Right side: links + motto */
+.officer-featured-body {
+    padding: 28px 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 14px;
+    width: 50%;
+}
+
+.officer-featured-links {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.officer-featured-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255,255,255,0.12);
+    color: rgba(255,255,255,0.85);
+    font-size: 0.82rem;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background 0.2s, color 0.2s;
+}
+
+.officer-featured-links a:hover {
+    background: rgba(255,255,255,0.22);
+    color: #fff;
+}
+
+.officer-featured-links a i {
+    font-size: 1rem;
+    color: rgba(255,255,255,0.7);
+}
+
+.officer-featured-motto {
+    background: rgba(255,255,255,0.08);
+    border-left: 3px solid rgba(255,255,255,0.4);
+    border-radius: 8px;
+    padding: 12px 18px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.officer-featured-motto i {
+    color: rgba(255,255,255,0.3);
+    font-size: 1.3rem;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.officer-featured-motto p {
+    color: rgba(255,255,255,0.8);
+    font-size: 0.88rem;
+    font-style: italic;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* Featured badge */
+.badge-featured {
+    background: rgba(255,255,255,0.2) !important;
+    color: #fff !important;
+    font-size: 0.7rem !important;
+    padding: 4px 14px !important;
+    border: 1px solid rgba(255,255,255,0.3);
+    margin-bottom: 8px !important;
+}
+
+/* ════════════════════════════════════════════
+   GRID CARDS (Executive Officers - like JP Connect)
+   ════════════════════════════════════════════ */
+.officer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.officer-grid-card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-top: 4px solid var(--poly-blue);
+    border-radius: 14px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+    position: relative;
+}
+
+.officer-grid-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(14,165,233,0.14);
+    border-color: var(--poly-blue);
+}
+
+/* Top section: photo + role badge */
+.officer-grid-top {
+    background: linear-gradient(135deg, #e0f2fe 0%, #f0f9ff 100%);
+    padding: 24px 20px 16px;
+    text-align: left;
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.officer-grid-photo {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--poly-blue);
+    box-shadow: 0 4px 14px rgba(14,165,233,0.25);
+    cursor: zoom-in;
+    transition: transform 0.3s;
+    flex-shrink: 0;
+}
+
+.officer-grid-photo:hover {
+    transform: scale(1.08);
+}
+
+/* Identity section (next to photo) */
+.officer-grid-identity {
+    flex: 1;
+    min-width: 0;
+}
+
+.officer-grid-identity h4 {
+    font-weight: 800;
+    color: #0f172a;
+    font-size: 1rem;
+    margin-bottom: 2px;
+    line-height: 1.3;
+}
+
+.officer-grid-identity .officer-grid-dept {
+    color: var(--poly-blue);
+    font-weight: 600;
+    font-size: 0.82rem;
+    margin-bottom: 0;
+}
+
+/* Body section */
+.officer-grid-body {
+    padding: 16px 20px 20px;
+    text-align: left;
+}
+
+.officer-grid-body h4 {
+    font-weight: 800;
+    color: #0f172a;
+    font-size: 1rem;
+    margin-bottom: 4px;
+    line-height: 1.3;
+}
+
+.officer-grid-dept {
+    color: var(--poly-blue);
+    font-weight: 600;
+    font-size: 0.82rem;
+    margin-bottom: 2px;
+}
+
+.officer-grid-term {
+    color: #94a3b8;
+    font-size: 0.78rem;
+    margin-bottom: 10px;
+}
+
+/* Social links */
+.officer-grid-links {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+}
+
+.officer-grid-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    color: var(--poly-blue-dark);
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-decoration: none;
+    background: var(--poly-blue-light);
+    padding: 4px 10px;
+    border-radius: 6px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.officer-grid-links a:hover {
+    background: var(--poly-blue);
+    color: #fff;
+}
+
+.officer-grid-links a i {
+    font-size: 0.92rem;
+    color: var(--poly-blue);
+}
+
+.officer-grid-links a:hover i {
+    color: #fff;
+}
+
+/* Motto / Quote */
+.officer-grid-motto {
+    background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+    border-left: 3px solid var(--poly-blue);
+    border-radius: 8px;
+    padding: 10px 14px;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.officer-grid-motto i {
+    color: var(--poly-blue);
+    opacity: 0.4;
+    font-size: 1.1rem;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.officer-grid-motto p {
+    color: #475569;
+    font-size: 0.8rem;
+    font-style: italic;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* Role badge (shared) */
+.officer-role-badge {
+    display: inline-block;
+    background: var(--poly-blue);
+    color: #fff;
+    font-size: 0.68rem;
+    font-weight: 700;
+    padding: 3px 12px;
+    border-radius: 50px;
+    letter-spacing: 0.8px;
+}
+
+/* ════════════════════════════════════════════
+   OFFICER MODAL (same as about.html)
+   ════════════════════════════════════════════ */
+.officer-modal .modal-content {
+    border: 3px solid var(--poly-blue);
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.officer-modal .modal-header {
+    background: linear-gradient(135deg, var(--poly-blue) 0%, var(--poly-blue-deep) 100%);
+    color: #fff;
+    border-bottom: none;
+    padding: 20px 24px;
+}
+
+.officer-modal .modal-header .modal-title {
+    font-weight: 800;
+    font-size: 1.25rem;
+}
+
+.officer-modal .modal-header .btn-close {
+    filter: invert(1);
+    opacity: 0.9;
+}
+
+.officer-modal .modal-body {
+    padding: 0;
+    background: #f8fafc;
+}
+
+.officer-modal .officer-header {
+    background: linear-gradient(135deg, #e0f2fe 0%, #f0f9ff 100%);
+    padding: 30px 24px;
+    text-align: center;
+    border-bottom: 2px solid #e0f2fe;
+}
+
+.officer-modal .officer-header img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--poly-blue);
+    margin-bottom: 16px;
+    box-shadow: 0 8px 24px rgba(14,165,233,0.25);
+    transition: transform 0.2s;
+}
+
+.officer-modal .officer-header img:hover {
+    transform: scale(1.05);
+}
+
+.officer-modal .officer-header h4 {
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 4px;
+}
+
+.officer-modal .officer-header .officer-position {
+    color: var(--poly-blue);
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.officer-modal .officer-header .officer-meta {
+    color: #64748b;
+    font-size: 0.85rem;
+    margin-top: 6px;
+}
+
+.officer-modal .officer-content { padding: 24px; }
+
+.officer-modal .content-block {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 16px;
+    border: 1px solid #e2e8f0;
+}
+
+.officer-modal .content-block:last-child { margin-bottom: 0; }
+
+.officer-modal .content-block h6 {
+    font-weight: 800;
+    color: var(--poly-blue-deep);
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.officer-modal .content-block h6 i { color: var(--poly-blue); }
+
+.officer-modal .content-block p {
+    color: #475569;
+    font-size: 0.92rem;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.officer-modal .speech-box {
+    background: linear-gradient(135deg, #e0f2fe 0%, #f0f9ff 100%);
+    border-left: 4px solid var(--poly-blue);
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin-bottom: 16px;
+}
+
+.officer-modal .speech-box .quote-icon {
+    font-size: 1.8rem;
+    color: var(--poly-blue);
+    opacity: 0.4;
+    line-height: 1;
+    margin-bottom: 8px;
+}
+
+.officer-modal .speech-box p {
+    color: #334155;
+    font-size: 0.95rem;
+    line-height: 1.8;
+    font-style: italic;
+    margin: 0;
+}
+
+.officer-modal .speech-box .quote-author {
+    text-align: right;
+    color: var(--poly-blue-dark);
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin-top: 12px;
+    font-style: normal;
+}
+
+/* ════════════════════════════════════════════
+   LIGHTBOX
+   ════════════════════════════════════════════ */
+.lightbox-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.85);
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+}
+
+.lightbox-overlay.active {
+    opacity: 1;
+    pointer-events: all;
+}
+
+.lightbox-overlay img {
+    max-width: 90vw;
+    max-height: 90vh;
+    object-fit: contain;
+    border-radius: 10px;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.5);
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 28px;
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 2.5rem;
+    cursor: pointer;
+    z-index: 100000;
+    line-height: 1;
+    transition: transform 0.2s;
+}
+
+.lightbox-close:hover {
+    transform: scale(1.2);
+}
+
+/* ── FOOTER ── */
+footer {
+    background: var(--poly-blue-deep);
+    color: #bae6fd;
+    text-align: center;
+    padding: 24px 16px;
+    font-size: 0.85rem;
+}
+
+footer a { color: #7dd3fc; text-decoration: none; }
+footer a:hover { color: #fff; }
+
+/* Force consistent navbar sizing */
+.poly-navbar .navbar-brand img {
+    width: 90px !important;
+    height: 90px !important;
+    object-fit: contain;
+}
+
+.poly-navbar .navbar-brand span {
+    font-size: 1rem !important;
+    line-height: 1.3 !important;
+}
+
+.poly-navbar .nav-link {
+    font-size: 0.9rem !important;
+    padding: 0.5rem 0.7rem !important;
+    position: relative !important;
+}
+
+/* Hide default dropdown arrow */
+.poly-navbar .nav-link.dropdown-toggle::after { display: none !important; }
+.poly-navbar .nav-link.dropdown-toggle i { font-size: 11px; margin-left: 6px; }
+
+/* ── Dropdown Menu ── */
+.poly-navbar .dropdown-menu {
+    border: none;
+    border-top: 3px solid var(--poly-blue);
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+    padding: 8px 0;
+    margin-top: 0;
+}
+
+.poly-navbar .dropdown-item {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--poly-blue-dark);
+    padding: 10px 20px;
+    transition: all 0.2s;
+}
+
+.poly-navbar .dropdown-item:hover {
+    background: var(--poly-blue-light);
+    color: var(--poly-blue-deep);
+    padding-left: 26px;
+}
+
+/* ════════════════════════════════════════════
+   RESPONSIVE
+   ════════════════════════════════════════════ */
+@media (max-width: 992px) {
+    .officer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .officer-featured-header {
+        width: 45%;
+        padding: 22px;
+    }
+
+    .officer-featured-body {
+        width: 55%;
+        padding: 22px;
+    }
+
+    .officer-featured-photo {
+        width: 90px;
+        height: 90px;
+    }
+
+    .officer-featured-identity h3 {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .page-banner h1 { font-size: 1.8rem; }
+
+    .officer-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    /* Featured card stacks vertically on mobile */
+    .officer-featured-card {
+        flex-direction: column;
+    }
+
+    .officer-featured-header {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid rgba(255,255,255,0.15);
+        padding: 24px;
+    }
+
+    .officer-featured-body {
+        width: 100%;
+        padding: 24px;
+    }
+
+    .officer-featured-photo {
+        width: 100px;
+        height: 100px;
+    }
+
+    .officer-featured-identity h3 {
+        font-size: 1.3rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .officer-featured-header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 14px;
+    }
+
+    .officer-featured-links {
+        justify-content: center;
+    }
+
+    .officer-grid-top {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .officer-grid-identity h4 {
+        font-size: 0.95rem;
+    }
+
+    .officer-grid-photo {
+        width: 80px;
+        height: 80px;
+    }
+
+    .officer-grid-body h4 {
+        font-size: 0.95rem;
+    }
+}
